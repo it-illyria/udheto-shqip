@@ -20,5 +20,5 @@ jobs:
       - name: Internal link check
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --exclude-mail "*.html" "*.md"
+          args: --no-progress "*.html" "*.md"
           fail: true
