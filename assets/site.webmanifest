@@ -1,0 +1,12 @@
+{
+  "name": "Udhëto Shqip",
+  "short_name": "Udhëto Shqip",
+  "description": "Live bus tracking, trip planner and intercity routes for Albania.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d7a7a",
+  "theme_color": "#0d7a7a",
+  "icons": [
+    { "src": "/assets/icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

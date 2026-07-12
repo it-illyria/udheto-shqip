@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://udheto-shqip.vercel.app/sitemap.xml
