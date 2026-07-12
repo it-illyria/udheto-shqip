@@ -20,5 +20,14 @@ jobs:
       - name: Internal link check
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress "*.html" "*.md"
+          # --root-dir resolves root-relative hrefs (e.g. "/", "/assets/...") against the repo root.
+          # The two --exclude entries are URLs that 404 until deploy/launch, not broken links:
+          #   - udheto-shqip.vercel.app: site isn't deployed to that domain yet
+          #   - Play Store id=com.jlika.albtransit: 404s until the app is published (see README)
+          # Remove each exclusion once its target is actually live.
+          args: >-
+            --no-progress --root-dir .
+            --exclude 'https://udheto-shqip\.vercel\.app.*'
+            --exclude 'https://play\.google\.com/store/apps/details\?id=com\.jlika\.albtransit'
+            "*.html" "*.md"
           fail: true
