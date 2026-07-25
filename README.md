@@ -51,7 +51,7 @@ Set **Base directory** to `.`, **Publish directory** to `.`, build command empty
 
 - [x] Canonical/OG/sitemap URLs point at `udheto-shqip.vercel.app`. If you later move to a custom domain, find-and-replace it across `index.html`, `privacy.html`, `support.html`, `robots.txt`, `sitemap.xml`, and this file
 - [ ] Put the final domain into Play Console → Store listing → "App website"
-- [ ] The Google Play badge on the landing page links to `https://play.google.com/store/apps/details?id=com.jlika.albtransit`, which 404s until the app is actually published — fine to ship pre-launch, just don't forget to verify once live
+- [x] The Google Play badge on the landing page links to `https://play.google.com/store/apps/details?id=com.lika_inc.udheto_shqip` — app is published, link verified live
 - [ ] Once the `tirana-transit` app's `docs/privacy.html` is edited, mirror the change into `privacy.html` here (there's no shared source — both copies must be kept in sync by hand)
 - [ ] No real favicon `.ico`/multi-size icon set — currently reusing the 512×512 PNG directly via `<link rel="icon">`, which modern browsers support fine, but run it through a favicon generator (e.g. realfavicongenerator.net) later for older-browser/OS polish
 - [ ] No analytics wired up — add a privacy-respecting option (Plausible, Umami) if you want visit numbers
