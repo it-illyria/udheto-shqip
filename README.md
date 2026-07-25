@@ -2,14 +2,26 @@
 
 Static marketing site: landing page, privacy policy, support/FAQ. Plain HTML/CSS/JS, no build step.
 
+This repo also doubles as the privacy-policy hub for every app I ship to Google Play — see [Privacy policies for all apps](#privacy-policies-for-all-apps) below.
+
 ## Pages
 
 - `index.html` — landing page (hero, features, stats)
-- `privacy.html` — privacy policy (sq/en). Kept in sync by hand with `docs/privacy.html` in the `tirana-transit` app repo — there's no shared source, so re-copy on edits
+- `privacy.html` — privacy policy for Udhëto Shqip (sq/en). Kept in sync by hand with `docs/privacy.html` in the `tirana-transit` app repo — there's no shared source, so re-copy on edits
+- `privacy/index.html` — index page listing the privacy policy for every app
 - `support.html` — support contact + FAQ
 - `404.html` — custom not-found page (Vercel/Netlify both serve this automatically for unmatched routes on a static site)
 - `robots.txt`, `sitemap.xml` — basic SEO/crawling config
 - `assets/site.webmanifest` — lets the site be "added to home screen"
+
+## Privacy policies for all apps
+
+Each Play Store listing needs its own public privacy-policy URL, so this repo holds one page per app instead of scattering them across app repos.
+
+- Udhëto Shqip's policy stays at the top-level `privacy.html` (that URL is already registered in Play Console — don't move it).
+- Every **new** app gets its own file at `privacy/<app-slug>.html` (copy `privacy.html`'s structure: sq/en sections, `<meta>` tags, effective date, package ID).
+- Add a row for it in `privacy/index.html`'s table.
+- If the policy also lives in the app's own repo (as `docs/privacy.html` does for `tirana-transit`), there's no shared source — re-copy by hand on every edit.
 
 Language is toggled client-side (`assets/lang.js`) via an `SQ`/`EN` switch in the header; choice persists in `localStorage`. No routing framework, no server.
 
