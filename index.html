@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Udhëto Shqip — Transporti publik i Shqipërisë</title>
-<meta name="description" content="Hartë live, planifikues udhëtimi dhe orare për autobusët urbanë, ndërqytetës dhe ndërkombëtarë në Shqipëri. / Live map, trip planner and schedules for urban, intercity and international buses in Albania.">
+<title>Udhëto Shqip — Gjeni autobusin, live</title>
+<meta name="description" content="Gjeni autobusin, shihni kur vjen dhe planifikoni udhëtimin tuaj — në Tiranë dhe në gjithë Shqipërinë. Live, falas, pa reklama. / Find your bus, see when it arrives, and plan your trip — in Tirana and across Albania. Live, free, no ads.">
 <link rel="icon" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="manifest" href="assets/site.webmanifest">
@@ -12,14 +12,14 @@
 <link rel="alternate" hreflang="sq" href="https://udheto-shqip.vercel.app/">
 <link rel="alternate" hreflang="en" href="https://udheto-shqip.vercel.app/">
 <link rel="alternate" hreflang="x-default" href="https://udheto-shqip.vercel.app/">
-<meta property="og:title" content="Udhëto Shqip">
-<meta property="og:description" content="Live bus tracking, trip planner and intercity routes for Albania.">
+<meta property="og:title" content="Udhëto Shqip — Gjeni autobusin, live">
+<meta property="og:description" content="Find your bus, see when it arrives, and plan your trip — anywhere in Albania.">
 <meta property="og:image" content="https://udheto-shqip.vercel.app/assets/feature-graphic.png">
 <meta property="og:url" content="https://udheto-shqip.vercel.app/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Udhëto Shqip">
-<meta name="twitter:description" content="Live bus tracking, trip planner and intercity routes for Albania.">
+<meta name="twitter:title" content="Udhëto Shqip — Gjeni autobusin, live">
+<meta name="twitter:description" content="Find your bus, see when it arrives, and plan your trip — anywhere in Albania.">
 <meta name="twitter:image" content="https://udheto-shqip.vercel.app/assets/feature-graphic.png">
 <meta name="theme-color" content="#0d7a7a">
 <link rel="stylesheet" href="assets/style.css">
@@ -32,7 +32,10 @@
       <img src="assets/icon.png" alt="Udhëto Shqip">
       <span>Udhëto Shqip</span>
     </a>
-    <div class="nav-links">
+    <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="nav-links">
       <a href="#features" lang="sq">Veçoritë</a>
       <a href="#features" lang="en">Features</a>
       <a href="support.html" lang="sq">Mbështetje</a>
@@ -53,8 +56,8 @@
       <img class="hero-icon" src="assets/icon.png" alt="">
       <h1 lang="sq">Transporti publik i&nbsp;Shqipërisë,<br>në <span class="hl">një aplikacion</span></h1>
       <h1 lang="en">Albania's public transport,<br>in <span class="hl">one app</span></h1>
-      <p class="tagline" lang="sq">Hartë live, planifikues udhëtimi dhe orare për 28+ linja urbane në Tiranë, 55 destinacione ndërqytetëse dhe 47 linja ndërkombëtare drejt 17 vendeve.</p>
-      <p class="tagline" lang="en">Live map, trip planner and schedules for 28+ urban lines in Tirana, 55 intercity destinations, and 47 international routes to 17 countries.</p>
+      <p class="tagline" lang="sq">Gjeni autobusin, shihni kur vjen dhe planifikoni udhëtimin tuaj — në Tiranë dhe në gjithë Shqipërinë.</p>
+      <p class="tagline" lang="en">Find your bus, see when it arrives, and plan your trip — in Tirana and across Albania.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.lika_inc.udheto_shqip" target="_blank" rel="noopener">
           <span lang="sq">Shkarko nga Google Play</span>
@@ -73,6 +76,28 @@
     <div class="hero-art">
       <div class="phone-frame">
         <img src="assets/feature-graphic.png" alt="Udhëto Shqip">
+      </div>
+      <div class="live-card" aria-hidden="true">
+        <div class="live-card-head">
+          <span>📍 Sheshi Skënderbej</span>
+          <span class="live-dot" lang="sq">LIVE</span>
+          <span class="live-dot" lang="en">LIVE</span>
+        </div>
+        <div class="live-card-row">
+          <span class="line-chip" style="--chip: var(--brand)">1A</span>
+          <span class="live-card-eta ok" lang="sq">për 4 min</span>
+          <span class="live-card-eta ok" lang="en">in 4 min</span>
+        </div>
+        <div class="live-card-row">
+          <span class="line-chip" style="--chip: var(--sky)">10</span>
+          <span class="live-card-eta ok" lang="sq">për 9 min</span>
+          <span class="live-card-eta ok" lang="en">in 9 min</span>
+        </div>
+        <div class="live-card-row">
+          <span class="line-chip" style="--chip: var(--accent)">3</span>
+          <span class="live-card-eta late" lang="sq">vonesë +6 min</span>
+          <span class="live-card-eta late" lang="en">delayed +6 min</span>
+        </div>
       </div>
       <span class="glow-badge" lang="sq">📍 Live tani në Tiranë</span>
       <span class="glow-badge" lang="en">📍 Live now in Tirana</span>
@@ -105,57 +130,114 @@
   </div>
 </section>
 
+<section class="block" id="live-demo">
+  <div class="wrap demo-split" data-reveal>
+    <div class="demo-copy">
+      <span class="eyebrow" lang="sq">Live</span>
+      <span class="eyebrow" lang="en">Live</span>
+      <h2 class="section-title" lang="sq">Mos prisni kot në stacion.</h2>
+      <h2 class="section-title" lang="en">Stop guessing at the stop.</h2>
+      <p class="section-sub" lang="sq">Shihni saktësisht ku ndodhet autobusi juaj dhe kur pritet të mbërrijë — jo një orar i vjetër, por pozicioni i tij tani.</p>
+      <p class="section-sub" lang="en">See exactly where your bus is and when it'll actually arrive — not an old timetable, its real position right now.</p>
+    </div>
+    <div class="demo-card live-card live-card-standalone">
+      <div class="live-card-head">
+        <span>📍 Sheshi Skënderbej</span>
+        <span class="live-dot" lang="sq">LIVE</span>
+        <span class="live-dot" lang="en">LIVE</span>
+      </div>
+      <div class="live-card-row">
+        <span class="line-chip" style="--chip: var(--brand)">1A</span>
+        <span class="live-card-eta ok" lang="sq">për 4 min</span>
+        <span class="live-card-eta ok" lang="en">in 4 min</span>
+      </div>
+      <div class="live-card-row">
+        <span class="line-chip" style="--chip: var(--sky)">10</span>
+        <span class="live-card-eta ok" lang="sq">për 9 min</span>
+        <span class="live-card-eta ok" lang="en">in 9 min</span>
+      </div>
+      <div class="live-card-row">
+        <span class="line-chip" style="--chip: var(--accent)">3</span>
+        <span class="live-card-eta late" lang="sq">vonesë +6 min</span>
+        <span class="live-card-eta late" lang="en">delayed +6 min</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="planner-demo">
+  <div class="wrap demo-split reverse" data-reveal>
+    <div class="demo-copy">
+      <span class="eyebrow" lang="sq">Planifikues</span>
+      <span class="eyebrow" lang="en">Trip planner</span>
+      <h2 class="section-title" lang="sq">Nga A në B, pa hamendësime.</h2>
+      <h2 class="section-title" lang="en">From A to B, no guessing.</h2>
+      <p class="section-sub" lang="sq">Vendosni nisjen dhe destinacionin — merrni rrugën më të shpejtë, me linjat dhe ecjen që ju duhen, në sekonda.</p>
+      <p class="section-sub" lang="en">Type your start and destination — get the fastest route, with the lines and walking you need, in seconds.</p>
+    </div>
+    <div class="demo-card route-card">
+      <div class="route-card-endpoints">
+        <span>Blloku</span>
+        <span class="route-arrow">→</span>
+        <span lang="sq">Sheshi Skënderbej</span>
+        <span lang="en">Skanderbeg Square</span>
+      </div>
+      <div class="route-card-step">
+        <span class="line-chip" style="--chip: var(--brand)">1A</span>
+        <span lang="sq">12 min me autobus</span>
+        <span lang="en">12 min by bus</span>
+      </div>
+      <div class="route-card-step">
+        <span class="route-step-icon">🚶</span>
+        <span lang="sq">3 min ecje</span>
+        <span lang="en">3 min walk</span>
+      </div>
+      <div class="route-card-total">
+        <span lang="sq">Gjithsej</span>
+        <span lang="en">Total</span>
+        <strong>15 min</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="features">
   <div class="wrap">
-    <span class="eyebrow" lang="sq">Veçoritë</span>
-    <span class="eyebrow" lang="en">Features</span>
-    <h2 class="section-title" lang="sq">Çfarë mund të bëni</h2>
-    <h2 class="section-title" lang="en">What you can do</h2>
+    <span class="eyebrow" lang="sq">Për çdo udhëtim</span>
+    <span class="eyebrow" lang="en">For every trip</span>
+    <h2 class="section-title" lang="sq">Çfarëdo qoftë udhëtimi juaj</h2>
+    <h2 class="section-title" lang="en">Whatever your trip is</h2>
     <p class="section-sub" lang="sq">E gjithë informacioni i transportit publik të Shqipërisë, në një vend të vetëm, i punueshëm edhe offline.</p>
     <p class="section-sub" lang="en">All of Albania's public transport information, in one place, and it works offline too.</p>
 
-    <div class="features-grid">
+    <div class="features-grid jtbd-grid">
       <div class="feature-card" data-reveal>
-        <span class="icon-badge" style="--badge-bg: color-mix(in srgb, #2b7fff 16%, transparent)">🗺️</span>
-        <h3 lang="sq">Hartë live</h3>
-        <h3 lang="en">Live map</h3>
-        <p lang="sq">Shihni në kohë reale autobusët e Tiranës, me ngjyrat e linjave dhe drejtimin e udhëtimit.</p>
-        <p lang="en">See every urban bus in Tirana moving in real time, with line colors and direction arrows.</p>
+        <span class="icon-badge" style="--badge-bg: color-mix(in srgb, #2b7fff 16%, transparent)">🚏</span>
+        <h3 lang="sq">"Dua ta kap autobusin tani"</h3>
+        <h3 lang="en">"I need to catch the bus now"</h3>
+        <p lang="sq">Shihni autobusët e Tiranës në kohë reale dhe merrni njoftim kur autobusi po i afrohet stacionit tuaj — hartë live dhe alarme të zgjuara.</p>
+        <p lang="en">See every Tirana bus moving in real time and get notified when it's approaching your stop — live map plus smart alarms.</p>
       </div>
       <div class="feature-card" data-reveal>
         <span class="icon-badge" style="--badge-bg: color-mix(in srgb, #e6a417 16%, transparent)">🧭</span>
-        <h3 lang="sq">Planifikues udhëtimi</h3>
-        <h3 lang="en">Trip planner</h3>
-        <p lang="sq">Vendosni nisjen dhe destinacionin, merrni tri rrugët më të shpejta në sekonda.</p>
-        <p lang="en">Type your origin and destination, get the three fastest routes in seconds.</p>
+        <h3 lang="sq">"Dua të shkoj diku në qytet"</h3>
+        <h3 lang="en">"I need to get somewhere in town"</h3>
+        <p lang="sq">Vendosni nisjen dhe destinacionin, merrni rrugën më të shpejtë, dhe fiksoni linjat që përdorni çdo ditë si të preferuara.</p>
+        <p lang="en">Enter your origin and destination, get the fastest route, and pin the lines you use every day as favorites.</p>
       </div>
       <div class="feature-card" data-reveal>
         <span class="icon-badge" style="--badge-bg: color-mix(in srgb, #14a3a3 16%, transparent)">🚌</span>
-        <h3 lang="sq">Linja ndërqytetëse &amp; ndërkombëtare</h3>
-        <h3 lang="en">Intercity &amp; international lines</h3>
-        <p lang="sq">55 destinacione shqiptare dhe 47 linja ndërkombëtare, me orare dhe informacion operatori.</p>
-        <p lang="en">55 Albanian destinations and 47 international routes, with departure grids and operator info.</p>
+        <h3 lang="sq">"Dua të shkoj në një qytet tjetër"</h3>
+        <h3 lang="en">"I need to get to another city"</h3>
+        <p lang="sq">55 destinacione ndërqytetëse dhe 47 linja ndërkombëtare drejt 17 vendeve, me orare dhe informacion operatori.</p>
+        <p lang="en">55 intercity destinations and 47 international routes to 17 countries, with departure times and operator info.</p>
       </div>
       <div class="feature-card" data-reveal>
-        <span class="icon-badge" style="--badge-bg: color-mix(in srgb, #e63946 16%, transparent)">⭐</span>
-        <h3 lang="sq">Të preferuarat</h3>
-        <h3 lang="en">Favorites</h3>
-        <p lang="sq">Fiksoni stacionet dhe linjat që përdorni çdo ditë, një prekje larg nga ekrani kryesor.</p>
-        <p lang="en">Pin the stops and lines you actually use — one tap from the home screen.</p>
-      </div>
-      <div class="feature-card" data-reveal>
-        <span class="icon-badge" style="--badge-bg: color-mix(in srgb, #8b5cf6 16%, transparent)">🔔</span>
-        <h3 lang="sq">Alarme të zgjuara</h3>
-        <h3 lang="en">Smart alarms</h3>
-        <p lang="sq">Merrni njoftim kur autobusi po i afrohet stacionit tuaj, edhe me ekranin të fikur.</p>
-        <p lang="en">Get notified when your bus is approaching your stop, even with the screen off.</p>
-      </div>
-      <div class="feature-card" data-reveal>
-        <span class="icon-badge" style="--badge-bg: color-mix(in srgb, #0d7a7a 16%, transparent)">📶</span>
-        <h3 lang="sq">Funksionon offline</h3>
-        <h3 lang="en">Works offline</h3>
-        <p lang="sq">Oraret, stacionet dhe linjat ruhen në pajisje pas hapjes së parë.</p>
-        <p lang="en">Schedules, stops and routes are cached on your device after the first launch.</p>
+        <span class="icon-badge" style="--badge-bg: color-mix(in srgb, #8b5cf6 16%, transparent)">✈️</span>
+        <h3 lang="sq">"Jam turist në Shqipëri"</h3>
+        <h3 lang="en">"I'm visiting Albania"</h3>
+        <p lang="sq">Transport urban, ndërqytetës dhe ndërkombëtar në një vend — pa pasur nevojë të merrni makinë. Funksionon edhe offline.</p>
+        <p lang="en">Urban, intercity and international transport in one app — no car needed. Works offline too.</p>
       </div>
     </div>
   </div>
@@ -203,6 +285,7 @@
 </footer>
 
 <script src="assets/lang.js"></script>
+<script src="assets/nav.js"></script>
 <script src="assets/reveal.js"></script>
 </body>
 </html>

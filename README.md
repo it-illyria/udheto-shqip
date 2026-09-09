@@ -1,6 +1,6 @@
 # Udhëto Shqip — website
 
-Static marketing site: landing page, privacy policy, support/FAQ. Plain HTML/CSS/JS, no build step.
+Static marketing site: landing page, privacy policy, support/FAQ. Plain HTML/CSS/JS, no build step. Plus two small Vercel serverless functions for the QR download redirect and its analytics.
 
 ## Pages
 
@@ -10,6 +10,24 @@ Static marketing site: landing page, privacy policy, support/FAQ. Plain HTML/CSS
 - `404.html` — custom not-found page (Vercel/Netlify both serve this automatically for unmatched routes on a static site)
 - `robots.txt`, `sitemap.xml` — basic SEO/crawling config
 - `assets/site.webmanifest` — lets the site be "added to home screen"
+
+## QR download redirect + analytics (Vercel only)
+
+The printed QR sticker (`scripts/generate_qr.py`) points at `/get`, which is rewritten (see `vercel.json`) to the serverless function `api/get.js`. It detects Android vs iPhone from the user-agent and 302-redirects straight to the right store; anything else gets a manual-pick fallback page. Every hit is logged (best-effort, never blocks the redirect) to Redis via `@upstash/redis`: total count, campaign, device, country, day, and a rolling list of the last 500 scans.
+
+Different QR codes for different placements (bus stops, stations, the airport, a specific bus) can all point at the same `/get` URL with a `?campaign=` query param, e.g. `/get?campaign=tirana_bus_001`. No param defaults to `campaign=sticker` (the printed sticker's URL is unchanged).
+
+View the numbers at `/admin/analytics` (not indexed, gated by an admin key you set yourself — see setup below).
+
+### One-time setup (in the Vercel dashboard)
+
+1. **Storage → Marketplace Database Providers → Redis** (Upstash) and connect it to this project. Vercel's old built-in "KV" product is deprecated — this Marketplace Redis integration is the replacement, and wires up the env vars automatically (either `KV_REST_API_URL`/`KV_REST_API_TOKEN` or `UPSTASH_REDIS_REST_URL`/`UPSTASH_REDIS_REST_TOKEN` depending on how the integration names them — `api/get.js` and `api/admin/stats.js` check both).
+2. **Settings → Environment Variables** → add `ADMIN_KEY` with a long random value. This is the passcode `/admin/analytics` asks for.
+3. Redeploy so the functions pick up the new env vars.
+
+Local preview via `npm run dev` (`serve`) is static-only and won't run `/get` or `/admin/analytics` — use `npx vercel dev` instead if you need to test those locally, with the same env vars pulled via `vercel env pull`.
+
+**Note:** this is scan-level analytics (device type, country, campaign, timestamp) with no cookies, accounts, or IP storage — but it's still data collection that isn't currently mentioned in `privacy.html`. Worth a line in the privacy policy if you want the site's "no trackers" claim to stay accurate; this endpoint doesn't touch the main site or app, only the physical QR sticker's redirect.
 
 Udhëto Shqip's policy stays at the top-level `privacy.html` (that URL is already registered in Play Console — don't move it).
 
@@ -36,6 +54,8 @@ Or connect this repo in the Vercel dashboard — no build command needed (static
 ## Deploy (Netlify)
 
 Set **Base directory** to `.`, **Publish directory** to `.`, build command empty.
+
+**Note:** `/get` and `/admin/analytics` only work on Vercel (they're Vercel serverless functions backed by Vercel KV — see below). On Netlify, `/get` currently 404s; the printed QR sticker needs the Vercel deployment to work.
 
 ## Before going live
 
