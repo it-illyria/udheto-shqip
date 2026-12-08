@@ -177,6 +177,7 @@ const NAV = [
   ['/ndercytetese', 'Ndërqytetëse', 'Intercity'],
   ['/nderkombetare', 'Ndërkombëtare', 'International'],
   ['/turistet', 'Turistët', 'Visitors'],
+  ['/qytetet', 'Qytete të tjera', 'Other cities'],
 ];
 
 function header(active) {
@@ -211,6 +212,7 @@ function footer() {
           <li><a href="/stacionet">${T('Stacionet', 'Stops')}</a></li>
           <li><a href="/ndercytetese">${T('Ndërqytetëse', 'Intercity')}</a></li>
           <li><a href="/nderkombetare">${T('Ndërkombëtare', 'International')}</a></li>
+          <li><a href="/qytetet">${T('Linjat e qyteteve të tjera', "Other cities' lines")}</a></li>
           <li><a href="/terminalet">${T('Terminalet', 'Terminals')}</a></li>
         </ul>
       </div>
@@ -543,6 +545,16 @@ function homePage() {
   </div>
 </section>
 
+<section class="block alt" id="qytetet">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">${T('Integrohen së shpejti në aplikacion', 'Coming soon to the app')}</span>
+      <h2 class="section-title">${T('Linjat e qyteteve të tjera', "Other cities' lines")}</h2>
+      <p class="section-sub">${T('Vlorë, Korçë, Shkodër, Divjakë, Elbasan dhe Sarandë: shihni cilat linja janë aktive dhe cilat kanë orar.', 'Vlorë, Korçë, Shkodër, Divjakë, Elbasan and Sarandë: see which lines are active and which have a timetable.')}</p></div>
+    <div class="grid auto" data-reveal>${otherCities.map((c) => `<a class="card" href="/qytetet"><h3>${esc(c.name)}</h3><p class="map-cap">${cityLines(c)}</p></a>`).join('')}</div>
+    <div style="margin-top:28px" class="cta-row"><a class="btn btn-primary" href="/qytetet">${T('Shiko të gjitha qytetet', 'See all cities')}</a></div>
+  </div>
+</section>
+
 <section class="block">
   <div class="wrap">
     <div class="section-head center"><h2 class="section-title">${T('Gati për t\'u nisur?', 'Ready to go?')}</h2>
@@ -785,6 +797,33 @@ function terminalPage(t) {
 }
 
 // ---- Airport / tourists --------------------------------------------------------
+// Other Albanian cities' urban bus services (hand-curated, data/other-cities.json)
+const otherCities = jsonFile('other-cities.json');
+const CITY_GROUPS = [
+  ['scheduled', 'Aktive me orar', 'Active with a timetable', '#16a34a'],
+  ['active', 'Aktive, pa orar publik', 'Active, no public timetable', '#d97706'],
+  ['planned', 'Jo aktive / në plan', 'Inactive / planned', '#6b7280'],
+];
+const cityLines = (c) => (c.lines ? `${esc(c.lines)} ${T('linja', 'lines')}` : T('Numri i panjohur', 'Count unknown'));
+function citiesPage() {
+  const groups = CITY_GROUPS.map(([st, sq, en, col]) => {
+    const list = otherCities.filter((c) => c.status === st);
+    if (!list.length) return '';
+    return `<h2 style="margin-top:36px"><span style="color:${col}">●</span> ${T(sq, en)}</h2>
+  <div class="grid c2">${list.map((c) => `<div class="card"><div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap"><h3 style="margin:0">${esc(c.name)}</h3><span class="pill">${cityLines(c)}</span></div>
+    <p class="map-cap" style="margin-top:12px">${T('Burimi', 'Source')}: ${esc(c.source)}</p>
+    <p class="map-cap">${T('Orari', 'Timetable')}: ${T(esc(c.schedule.sq), esc(c.schedule.en))}</p>
+    <p class="map-cap">${T('Besueshmëria', 'Confidence')}: ${T(esc(c.confidence.sq), esc(c.confidence.en))}</p></div>`).join('')}</div>`;
+  }).join('');
+  const body = `
+<section class="page-hero"><div class="wrap"><h1>${T('Linjat e qyteteve të tjera', "Other cities' bus lines")}</h1>
+<p class="lead">${T('Cilat qytete shqiptare kanë transport urban, cilat linja kanë orar dhe cilat jo ende.', 'Which Albanian cities run urban buses, which lines have a timetable and which do not yet.')}</p>
+<p style="margin-top:14px"><span class="pill brand">${T('Integrohen së shpejti në aplikacion', 'Coming soon to the app')}</span></p></div></section>
+<div class="wrap page">${groups}
+<div class="note warn" style="margin-top:32px">${T('Numrat vijnë nga burime publike të bashkive dhe kanë nivele të ndryshme besueshmërie; verifikojini para udhëtimit. Linjat urbane të Tiranës me orar zyrtar janë te <a href="/linjat">Linjat</a>.', 'Figures come from public municipal sources with varying confidence; verify before you travel. Tirana urban lines with official timetables are under <a href="/linjat">Lines</a>.')}</div></div>${ctaBand('Linjat e reja së shpejti në aplikacion', 'New lines coming soon to the app')}`;
+  return layout({ path: '/qytetet', title: 'Linjat e qyteteve të tjera — Vlorë, Korçë, Shkodër dhe më shumë', desc: 'Transporti urban në Vlorë, Korçë, Shkodër, Divjakë, Elbasan dhe Sarandë: cilat linja janë aktive, cilat kanë orar dhe cilat nuk janë ende aktive.', body, active: '/qytetet', crumbs: [['Kryefaqja', '/'], ['Qytete të tjera']] });
+}
+
 function airportPage() {
   const cards = airport.map((l) => `<div class="card">
     <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="chip" style="--c:#e63946;--tc:#fff">${esc(l.shortName)}</span><h3 style="margin:0">${esc(l.longName)}</h3></div>
@@ -894,6 +933,7 @@ emitIndex('/terminalet', terminalsIndex());
 for (const t of terminals) emit(`/terminalet/${t.slug}`, terminalPage(t));
 emit('/aeroporti', airportPage());
 emit('/turistet', touristPage());
+emit('/qytetet', citiesPage());
 emit('/te-dhenat', dataPage());
 emit('/faq', faqPage());
 emit('/privacy', legacyPage('privacy', '/privacy', 'Politika e Privatësisë', 'Udhëto Shqip mbledh sa më pak të dhëna të jetë e mundur. Ja saktësisht çfarë, dhe pse.'));
