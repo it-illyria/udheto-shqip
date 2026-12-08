@@ -1,0 +1,20 @@
+# Udhëto Shqip
+
+> Aplikacion falas për transportin publik në Shqipëri: linjat urbane të Tiranës (orare zyrtare GTFS të Bashkisë Tiranë, CC BY-SA 4.0), autobusë ndërqytetës dhe ndërkombëtarë, stacione, terminale dhe aeroporti Rinas. Projekt i pavarur, jo zyrtar i Bashkisë. / Free app for public transport in Albania: Tirana urban bus lines, intercity and international routes, stops, terminals and Rinas airport.
+
+## Fakte kryesore / Key facts
+- 27 linja urbane, 297 stacione, 69 linja ndërqytetëse, 47 linja ndërkombëtare.
+- Pozicionet e autobusëve janë të përllogaritura nga oraret (GTFS-Realtime ende i papublikuar nga Bashkia).
+- Oraret ndërqytetëse/ndërkombëtare janë të përafërta; verifikohen në terminal.
+- Android: https://play.google.com/store/apps/details?id=com.lika_inc.udheto_shqip · iOS: https://apps.apple.com/us/app/udh%C3%ABto-shqip/id6802132313
+
+## Faqet kryesore / Main pages
+- [Linjat urbane](https://udheto-shqip.vercel.app/linjat): të gjitha linjat e Tiranës me itinerar dhe orar
+- [Stacionet](https://udheto-shqip.vercel.app/stacionet): stacionet urbane dhe linjat që i shërbejnë
+- [Ndërqytetëse](https://udheto-shqip.vercel.app/ndercytetese): linjat ndërqytetëse me çmime dhe operatorë
+- [Ndërkombëtare](https://udheto-shqip.vercel.app/nderkombetare): linjat drejt 17 vendeve
+- [Terminalet](https://udheto-shqip.vercel.app/terminalet): adresat dhe linjat për çdo terminal
+- [Aeroporti Rinas](https://udheto-shqip.vercel.app/aeroporti): autobus GT 8260 dhe GT 8262
+- [Qytete të tjera](https://udheto-shqip.vercel.app/qytetet): Vlorë, Korçë, Shkodër, Divjakë, Elbasan, Sarandë (integrohen së shpejti)
+- [Pyetje të shpeshta](https://udheto-shqip.vercel.app/faq)
+- [Të dhënat & burimet](https://udheto-shqip.vercel.app/te-dhenat): burimet, licenca dhe saktësia

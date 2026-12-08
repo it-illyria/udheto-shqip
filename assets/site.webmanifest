@@ -1,12 +1,22 @@
 {
+  "id": "/",
   "name": "Udhëto Shqip",
   "short_name": "Udhëto Shqip",
-  "description": "Live bus tracking, trip planner and intercity routes for Albania.",
+  "description": "Transporti publik i Shqipërisë në një aplikacion: linjat e Tiranës, orare, stacione, autobusë ndërqytetës dhe ndërkombëtarë.",
+  "lang": "sq",
+  "dir": "ltr",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "categories": ["travel", "navigation", "transportation"],
   "background_color": "#0d7a7a",
   "theme_color": "#0d7a7a",
   "icons": [
-    { "src": "/assets/icon.png", "sizes": "512x512", "type": "image/png" }
-  ]
+    { "src": "/assets/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "related_applications": [
+    { "platform": "play", "id": "com.lika_inc.udheto_shqip", "url": "https://play.google.com/store/apps/details?id=com.lika_inc.udheto_shqip" },
+    { "platform": "itunes", "url": "https://apps.apple.com/us/app/udh%C3%ABto-shqip/id6802132313" }
+  ],
+  "prefer_related_applications": false
 }

@@ -256,7 +256,7 @@ function emit(urlPath, html) {
 // Section index pages live at <dir>/index.html so /linjat resolves without a trailing slash.
 const emitIndex = (urlPath, html) => emit(urlPath + '/', html);
 
-function layout({ path: p, title, desc, body, active = '', jsonld = [], crumbs = null, home = false }) {
+function layout({ path: p, title, desc, body, active = '', jsonld = [], crumbs = null, home = false, noindex = false, geo = null }) {
   const fullTitle = home ? title : `${title} — ${NAME}`;
   const url = SITE + (p === '/' ? '/' : p);
   const ld = [...jsonld];
@@ -273,6 +273,19 @@ function layout({ path: p, title, desc, body, active = '', jsonld = [], crumbs =
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(desc)}">
+<meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}">
+<meta name="author" content="${NAME}">
+<meta name="application-name" content="${NAME}">
+<meta name="apple-itunes-app" content="app-id=6802132313, app-argument=${url}">
+<meta name="google-play-app" content="app-id=com.lika_inc.udheto_shqip">
+<meta name="geo.region" content="AL">
+<meta name="geo.country" content="AL">
+${geo ? `<meta name="geo.placename" content="${esc(geo.name)}">
+<meta name="geo.position" content="${geo.lat};${geo.lon}">
+<meta name="ICBM" content="${geo.lat}, ${geo.lon}">
+` : '<meta name="geo.placename" content="Tiranë, Shqipëri">\n'}<link rel="alternate" hreflang="sq" href="${url}">
+<link rel="alternate" hreflang="en" href="${url}">
+<link rel="alternate" hreflang="x-default" href="${url}">
 <link rel="icon" href="/assets/icon.png">
 <link rel="apple-touch-icon" href="/assets/icon.png">
 <link rel="manifest" href="/assets/site.webmanifest">
@@ -283,7 +296,15 @@ function layout({ path: p, title, desc, body, active = '', jsonld = [], crumbs =
 <meta property="og:url" content="${url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${NAME}">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="sq_AL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="${NAME} — transporti publik i Shqipërisë">
+<meta name="twitter:title" content="${esc(fullTitle)}">
+<meta name="twitter:description" content="${esc(desc)}">
+<meta name="twitter:image" content="${SITE}/assets/feature-graphic.png">
+<meta name="twitter:image:alt" content="${NAME} — transporti publik i Shqipërisë">
 <meta name="theme-color" content="#0d7a7a">
 <link rel="stylesheet" href="/assets/style.css">
 ${ld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
@@ -573,7 +594,9 @@ function homePage() {
   return layout({
     path: '/', home: true, title: 'Udhëto Shqip — Transporti publik i Shqipërisë në një aplikacion',
     desc: 'Linjat urbane të Tiranës, autobusët ndërqytetës dhe ndërkombëtarë: orare, stacione dhe harta. Falas, pa reklama. / Tirana bus lines plus intercity and international routes: timetables, stops and maps.',
-    body, jsonld: [app, { '@context': 'https://schema.org', '@type': 'Organization', name: NAME, url: SITE + '/', logo: SITE + '/assets/icon.png' }],
+    body, jsonld: [app, { '@context': 'https://schema.org', '@type': 'WebSite', name: NAME, url: SITE + '/', inLanguage: ['sq', 'en'] },
+      { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQS.slice(0, 5).map(([qs, , as]) => ({ '@type': 'Question', name: qs, acceptedAnswer: { '@type': 'Answer', text: as.replace(/<[^>]+>/g, '') } })) },
+      { '@context': 'https://schema.org', '@type': 'Organization', name: NAME, url: SITE + '/', logo: SITE + '/assets/icon.png' }],
   });
 }
 function fmtDate(yyyymmdd) { const s = String(yyyymmdd); return `${s.slice(6, 8)}.${s.slice(4, 6)}.${s.slice(0, 4)}`; }
@@ -686,6 +709,10 @@ function stopPage(g) {
     path: stopHref(g), title: `Stacioni ${g.name} — linjat dhe oraret`,
     desc: `Stacioni ${g.name} në Tiranë: linjat ${lines.map((r) => r.short).join(', ')}, nisja e parë dhe e fundit.`,
     body, active: '/stacionet', crumbs: [['Kryefaqja', '/'], ['Stacionet', '/stacionet'], [g.name]],
+    geo: { name: `${g.name}, Tiranë`, lat: g.lat.toFixed(5), lon: g.lon.toFixed(5) },
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'BusStop', name: g.name, url: SITE + stopHref(g),
+      geo: { '@type': 'GeoCoordinates', latitude: +g.lat.toFixed(5), longitude: +g.lon.toFixed(5) },
+      address: { '@type': 'PostalAddress', addressLocality: 'Tiranë', addressCountry: 'AL' } }],
   });
 }
 
@@ -793,7 +820,11 @@ function terminalPage(t) {
   <h2>${T(`Linjat nga ky terminal (${t.routes.length})`, `Routes from this terminal (${t.routes.length})`)}</h2>
   <div class="grid auto">${t.routes.map((r) => routeCard(r, base)).join('')}</div>
 </div>`;
-  return layout({ path: `/terminalet/${t.slug}`, title: `${t.nameAl} — adresa dhe linjat`, desc: `${t.nameAl}, ${t.address}. Linjat dhe vendndodhja.`, body, crumbs: [['Kryefaqja', '/'], ['Terminalet', '/terminalet'], [t.nameAl]] });
+  return layout({ path: `/terminalet/${t.slug}`, title: `${t.nameAl} — adresa dhe linjat`, desc: `${t.nameAl}, ${t.address}. Linjat dhe vendndodhja.`, body, crumbs: [['Kryefaqja', '/'], ['Terminalet', '/terminalet'], [t.nameAl]],
+    geo: { name: t.nameAl, lat, lon },
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'BusStation', name: t.nameAl, alternateName: t.name, url: SITE + `/terminalet/${t.slug}`,
+      geo: { '@type': 'GeoCoordinates', latitude: lat, longitude: lon },
+      address: { '@type': 'PostalAddress', streetAddress: t.address, addressCountry: 'AL' } }] });
 }
 
 // ---- Airport / tourists --------------------------------------------------------
@@ -821,7 +852,12 @@ function citiesPage() {
 <p style="margin-top:14px"><span class="pill brand">${T('Integrohen së shpejti në aplikacion', 'Coming soon to the app')}</span></p></div></section>
 <div class="wrap page">${groups}
 <div class="note warn" style="margin-top:32px">${T('Numrat vijnë nga burime publike të bashkive dhe kanë nivele të ndryshme besueshmërie; verifikojini para udhëtimit. Linjat urbane të Tiranës me orar zyrtar janë te <a href="/linjat">Linjat</a>.', 'Figures come from public municipal sources with varying confidence; verify before you travel. Tirana urban lines with official timetables are under <a href="/linjat">Lines</a>.')}</div></div>${ctaBand('Linjat e reja së shpejti në aplikacion', 'New lines coming soon to the app')}`;
-  return layout({ path: '/qytetet', title: 'Linjat e qyteteve të tjera — Vlorë, Korçë, Shkodër dhe më shumë', desc: 'Transporti urban në Vlorë, Korçë, Shkodër, Divjakë, Elbasan dhe Sarandë: cilat linja janë aktive, cilat kanë orar dhe cilat nuk janë ende aktive.', body, active: '/qytetet', crumbs: [['Kryefaqja', '/'], ['Qytete të tjera']] });
+  return layout({ path: '/qytetet', title: 'Linjat e qyteteve të tjera — Vlorë, Korçë, Shkodër dhe më shumë', desc: 'Transporti urban në Vlorë, Korçë, Shkodër, Divjakë, Elbasan dhe Sarandë: cilat linja janë aktive, cilat kanë orar dhe cilat nuk janë ende aktive.', body, active: '/qytetet', crumbs: [['Kryefaqja', '/'], ['Qytete të tjera']],
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
+      { '@type': 'Question', name: 'Cilat qytete shqiptare kanë transport urban me autobus?', acceptedAnswer: { '@type': 'Answer', text: 'Përveç Tiranës, transport urban me autobus ka në Vlorë, Korçë, Shkodër, Divjakë dhe Elbasan; në Sarandë ka vetëm pak linja dhe janë kërkuar 2 të reja.' } },
+      { '@type': 'Question', name: 'Cilat qytete kanë orar publik për autobusët urbanë?', acceptedAnswer: { '@type': 'Answer', text: 'Vetëm Vlora ka një feed orari jo-zyrtar, për 1 nga 6 linjat. Në qytetet e tjera nuk ka orar publik; vetëm Tirana publikon feed zyrtar GTFS.' } },
+      { '@type': 'Question', name: 'Kur do të shtohen këto linja në aplikacion?', acceptedAnswer: { '@type': 'Answer', text: 'Integrohen së shpejti në aplikacionin Udhëto Shqip, sapo të ketë të dhëna orari të besueshme.' } },
+    ] }, { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Linjat e qyteteve të tjera', itemListElement: otherCities.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name })) }] });
 }
 
 function airportPage() {
@@ -911,7 +947,7 @@ function notFound() {
 <p class="section-sub" style="margin:14px auto">${T('Kjo faqe nuk u gjet. Provoni të kërkoni një linjë ose stacion.', 'This page was not found. Try searching for a line or a stop.')}</p>
 <div style="display:flex;justify-content:center;margin-top:24px">${searchBox('light')}</div>
 <p style="margin-top:28px"><a class="btn btn-primary" href="/">${T('Kryefaqja', 'Home')}</a></p></div></section>`;
-  return layout({ path: '/404', title: 'Faqja nuk u gjet', desc: 'Faqja nuk u gjet.', body });
+  return layout({ path: '/404', title: 'Faqja nuk u gjet', desc: 'Faqja nuk u gjet.', body, noindex: true });
 }
 
 // ---------------------------------------------------------------------------
@@ -957,6 +993,27 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${SITE}${u === '/' ? '/' : u.replace(/\/$/, '')}</loc><lastmod>${TODAY}</lastmod><priority>${prio(u)}</priority></url>`).join('\n')}
 </urlset>
+`);
+fs.writeFileSync(path.join(ROOT, 'llms.txt'), `# ${NAME}
+
+> Aplikacion falas për transportin publik në Shqipëri: linjat urbane të Tiranës (orare zyrtare GTFS të Bashkisë Tiranë, CC BY-SA 4.0), autobusë ndërqytetës dhe ndërkombëtarë, stacione, terminale dhe aeroporti Rinas. Projekt i pavarur, jo zyrtar i Bashkisë. / Free app for public transport in Albania: Tirana urban bus lines, intercity and international routes, stops, terminals and Rinas airport.
+
+## Fakte kryesore / Key facts
+- ${routes.length} linja urbane, ${groups.size} stacione, ${icRoutes.length} linja ndërqytetëse, ${intlRoutes.length} linja ndërkombëtare.
+- Pozicionet e autobusëve janë të përllogaritura nga oraret (GTFS-Realtime ende i papublikuar nga Bashkia).
+- Oraret ndërqytetëse/ndërkombëtare janë të përafërta; verifikohen në terminal.
+- Android: ${PLAY} · iOS: ${APPSTORE}
+
+## Faqet kryesore / Main pages
+- [Linjat urbane](${SITE}/linjat): të gjitha linjat e Tiranës me itinerar dhe orar
+- [Stacionet](${SITE}/stacionet): stacionet urbane dhe linjat që i shërbejnë
+- [Ndërqytetëse](${SITE}/ndercytetese): linjat ndërqytetëse me çmime dhe operatorë
+- [Ndërkombëtare](${SITE}/nderkombetare): linjat drejt 17 vendeve
+- [Terminalet](${SITE}/terminalet): adresat dhe linjat për çdo terminal
+- [Aeroporti Rinas](${SITE}/aeroporti): autobus GT 8260 dhe GT 8262
+- [Qytete të tjera](${SITE}/qytetet): Vlorë, Korçë, Shkodër, Divjakë, Elbasan, Sarandë (integrohen së shpejti)
+- [Pyetje të shpeshta](${SITE}/faq)
+- [Të dhënat & burimet](${SITE}/te-dhenat): burimet, licenca dhe saktësia
 `);
 fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
