@@ -1,0 +1,1586 @@
+{
+ "routes": [
+  {
+   "id": "tirana_prishtina",
+   "name": "Tirana - Prishtina",
+   "nameAl": "Tiranë - Prishtinë",
+   "origin": "Tiranë",
+   "destination": "Prishtinë",
+   "country": "Kosovo",
+   "countryFlag": "🇽🇰",
+   "terminalId": "east",
+   "distanceKm": 259,
+   "durationMinutes": 240,
+   "priceEur": 17,
+   "departureTimes": [
+    "04:00",
+    "05:45",
+    "06:00",
+    "06:30",
+    "07:00",
+    "08:00",
+    "09:00",
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00",
+    "13:00",
+    "14:00",
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00",
+    "19:00",
+    "20:00",
+    "21:00",
+    "23:30"
+   ],
+   "returnTimes": [
+    "04:00",
+    "05:00",
+    "06:00",
+    "07:00",
+    "08:00",
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00",
+    "13:00",
+    "14:00",
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00",
+    "19:00",
+    "20:00",
+    "21:00"
+   ],
+   "frequency": "21 daily departures, 04:00-23:30",
+   "frequencyAl": "21 nisje ditore, 04:00-23:30",
+   "operators": [
+    "Sharr Travel",
+    "Kabashi Tours",
+    "Arditi Tours",
+    "Tirana Metropol",
+    "Albus Travel",
+    "Arbeni Tours",
+    "Memi Reisen",
+    "Barileva Turist",
+    "Vellezrit Thaqi",
+    "Zhur Tours",
+    "El-Alba Trans",
+    "Pati Travel"
+   ],
+   "notes": "Most frequent international route. Fastest trip 3h 35min (Arbeni Tours). Border crossing at Morinë/Vermicë. Some buses depart from Str. Dritan Hoxha. Route via Kukës and the Rruga e Kombit highway.",
+   "notesAl": "Linja ndërkombëtare më e shpeshtë. Udhëtimi më i shpejtë 3h 35min (Arbeni Tours). Kalimi kufitar në Morinë/Vermicë. Disa autobusë nisen nga Rr. Dritan Hoxha. Itinerari nëpërmjet Kukësit dhe autostradës Rruga e Kombit."
+  },
+  {
+   "id": "tirana_prizren",
+   "name": "Tirana - Prizren",
+   "nameAl": "Tiranë - Prizren",
+   "origin": "Tiranë",
+   "destination": "Prizren",
+   "country": "Kosovo",
+   "countryFlag": "🇽🇰",
+   "terminalId": "east",
+   "distanceKm": 184,
+   "durationMinutes": 180,
+   "priceEur": 17,
+   "departureTimes": [
+    "04:00",
+    "05:45",
+    "06:00",
+    "07:00",
+    "08:00",
+    "08:30",
+    "09:00",
+    "09:00",
+    "10:00",
+    "11:00",
+    "11:00",
+    "12:00",
+    "13:00",
+    "14:00",
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00",
+    "19:00",
+    "20:00"
+   ],
+   "returnTimes": [
+    "04:00",
+    "05:00",
+    "06:00",
+    "07:00",
+    "08:00",
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00",
+    "13:00",
+    "14:00",
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00",
+    "19:00"
+   ],
+   "frequency": "22 daily departures, 04:00-20:00",
+   "frequencyAl": "22 nisje ditore, 04:00-20:00",
+   "operators": [
+    "Sharr Travel",
+    "Kabashi Tours",
+    "Arditi Tours",
+    "Tirana Metropol",
+    "Arbeni Tours",
+    "Memi Reisen",
+    "Vellezrit Thaqi",
+    "Zhur Tours",
+    "El-Alba Trans",
+    "Pati Travel"
+   ],
+   "notes": "Fastest trip 2h 30min. Border crossing at Morinë/Vermicë. Arrival at Prizren Station or Vrrini Center.",
+   "notesAl": "Udhëtimi më i shpejtë 2h 30min. Kalimi kufitar në Morinë/Vermicë. Mbërritja në Stacionin e Prizrenit ose Qendrën Vrrini."
+  },
+  {
+   "id": "tirana_peja",
+   "name": "Tirana - Peja",
+   "nameAl": "Tiranë - Pejë",
+   "origin": "Tiranë",
+   "destination": "Pejë",
+   "country": "Kosovo",
+   "countryFlag": "🇽🇰",
+   "terminalId": "east",
+   "distanceKm": 276,
+   "durationMinutes": 264,
+   "priceEur": 18,
+   "departureTimes": [
+    "06:00",
+    "08:00",
+    "10:00",
+    "14:00",
+    "16:00"
+   ],
+   "returnTimes": [
+    "06:00",
+    "08:00",
+    "10:00",
+    "14:00"
+   ],
+   "frequency": "4-7 daily departures",
+   "frequencyAl": "4-7 nisje ditore",
+   "operators": [
+    "Tirana Metropol",
+    "Kabashi Tours",
+    "Arditi Tours",
+    "Arbeni Tours",
+    "Albus Travel"
+   ],
+   "notes": "Fastest trip 4h 19min. Some buses stop in Prizren en route. Route via Morinë border crossing.",
+   "notesAl": "Udhëtimi më i shpejtë 4h 19min. Disa autobusë ndalojnë në Prizren gjatë rrugës. Itinerari nëpërmjet kalimit kufitar të Morinës."
+  },
+  {
+   "id": "tirana_gjakova",
+   "name": "Tirana - Gjakova",
+   "nameAl": "Tiranë - Gjakovë",
+   "origin": "Tiranë",
+   "destination": "Gjakovë",
+   "country": "Kosovo",
+   "countryFlag": "🇽🇰",
+   "terminalId": "east",
+   "distanceKm": 219,
+   "durationMinutes": 214,
+   "priceEur": 17,
+   "departureTimes": [
+    "06:00",
+    "08:00",
+    "11:00",
+    "14:00",
+    "16:00"
+   ],
+   "returnTimes": [
+    "05:00",
+    "08:00",
+    "12:00",
+    "16:00"
+   ],
+   "frequency": "5 daily departures, 06:00-16:00",
+   "frequencyAl": "5 nisje ditore, 06:00-16:00",
+   "operators": [
+    "Tirana Metropol",
+    "Kabashi Tours",
+    "Arbeni Tours",
+    "Sharr Travel"
+   ],
+   "notes": "Average journey 3h 34min. Route via Prizren. Border crossing at Morinë/Vermicë.",
+   "notesAl": "Udhëtimi mesatar 3h 34min. Itinerari nëpërmjet Prizrenit. Kalimi kufitar në Morinë/Vermicë."
+  },
+  {
+   "id": "tirana_ferizaj",
+   "name": "Tirana - Ferizaj",
+   "nameAl": "Tiranë - Ferizaj",
+   "origin": "Tiranë",
+   "destination": "Ferizaj",
+   "country": "Kosovo",
+   "countryFlag": "🇽🇰",
+   "terminalId": "east",
+   "distanceKm": 240,
+   "durationMinutes": 295,
+   "priceEur": 18,
+   "departureTimes": [
+    "06:00",
+    "09:00",
+    "12:00",
+    "15:00"
+   ],
+   "returnTimes": [
+    "06:00",
+    "09:00",
+    "13:00"
+   ],
+   "frequency": "3-4 daily departures (via Prizren)",
+   "frequencyAl": "3-4 nisje ditore (nëpërmjet Prizrenit)",
+   "operators": [
+    "Arbeni Tours",
+    "Kabashi Tours",
+    "Sharr Travel"
+   ],
+   "notes": "No direct bus. Transfer in Prizren required. Total journey ~4h 55min. Route via Morinë border crossing.",
+   "notesAl": "Nuk ka autobus të drejtpërdrejtë. Kërkohet ndryshim në Prizren. Udhëtimi total ~4h 55min. Itinerari nëpërmjet kalimit kufitar të Morinës."
+  },
+  {
+   "id": "tirana_skopje",
+   "name": "Tirana - Skopje",
+   "nameAl": "Tiranë - Shkup",
+   "origin": "Tiranë",
+   "destination": "Skopje",
+   "country": "North Macedonia",
+   "countryFlag": "🇲🇰",
+   "terminalId": "east",
+   "distanceKm": 242,
+   "durationMinutes": 354,
+   "priceEur": 22,
+   "departureTimes": [
+    "06:00",
+    "07:00",
+    "07:30",
+    "08:00",
+    "19:00"
+   ],
+   "returnTimes": [
+    "06:00",
+    "08:00",
+    "14:00",
+    "16:00"
+   ],
+   "frequency": "5 daily departures",
+   "frequencyAl": "5 nisje ditore",
+   "operators": [
+    "Vector Travel",
+    "Kei-Reisen",
+    "Nela Travel & Tours",
+    "Sharr Travel",
+    "Arbeni Tours",
+    "Kabashi Tours",
+    "Albus Travel",
+    "FlixBus"
+   ],
+   "notes": "Average duration ~5h 54min. Fastest trip 4h (Ido Tours). Route via Elbasan and Struga or via Tetovo. Border crossing at Qafë Thanë or Bllatë. Tirana Metropol departs from Str. Dritan Hoxha (25€). FlixBus also operates this route.",
+   "notesAl": "Kohëzgjatja mesatare ~5h 54min. Udhëtimi më i shpejtë 4h (Ido Tours). Itinerari nëpërmjet Elbasanit dhe Strugës ose nëpërmjet Tetovës. Kalimi kufitar në Qafë Thanë ose Bllatë. Tirana Metropol niset nga Rr. Dritan Hoxha (25€). FlixBus gjithashtu operon këtë linjë."
+  },
+  {
+   "id": "tirana_ohrid",
+   "name": "Tirana - Ohrid",
+   "nameAl": "Tiranë - Ohër",
+   "origin": "Tiranë",
+   "destination": "Ohrid",
+   "country": "North Macedonia",
+   "countryFlag": "🇲🇰",
+   "terminalId": "east",
+   "distanceKm": 125,
+   "durationMinutes": 172,
+   "priceEur": 17,
+   "departureTimes": [
+    "08:00",
+    "08:00",
+    "13:00",
+    "17:00",
+    "18:00"
+   ],
+   "returnTimes": [
+    "08:00",
+    "10:00",
+    "14:00",
+    "17:00"
+   ],
+   "frequency": "5 daily departures, 08:00-18:00",
+   "frequencyAl": "5 nisje ditore, 08:00-18:00",
+   "operators": [
+    "Nela Travel & Tours",
+    "Amalfi Tours",
+    "Diamant Travel",
+    "Gazmend Turist",
+    "Albani Tours"
+   ],
+   "notes": "Fastest trip 2h 20min (Eurobus). Average 2h 52min. UNESCO World Heritage lakeside town. Border crossing at Qafë Thanë. FlixBus also serves this route (~17€).",
+   "notesAl": "Udhëtimi më i shpejtë 2h 20min (Eurobus). Mesatarisht 2h 52min. Qytet buzë liqenit, trashëgimi botërore e UNESCO. Kalimi kufitar në Qafë Thanë. FlixBus gjithashtu shërben këtë linjë (~17€)."
+  },
+  {
+   "id": "tirana_struga",
+   "name": "Tirana - Struga",
+   "nameAl": "Tiranë - Strugë",
+   "origin": "Tiranë",
+   "destination": "Struga",
+   "country": "North Macedonia",
+   "countryFlag": "🇲🇰",
+   "terminalId": "east",
+   "distanceKm": 111,
+   "durationMinutes": 195,
+   "priceEur": 17,
+   "departureTimes": [
+    "07:00",
+    "08:00",
+    "10:00",
+    "13:00",
+    "15:00",
+    "17:00",
+    "19:00"
+   ],
+   "returnTimes": [
+    "06:00",
+    "08:00",
+    "10:00",
+    "14:00",
+    "16:00"
+   ],
+   "frequency": "Up to 8 daily departures, 07:00-19:00",
+   "frequencyAl": "Deri në 8 nisje ditore, 07:00-19:00",
+   "operators": [
+    "Vector Travel",
+    "Nela Travel & Tours",
+    "Diamant Travel",
+    "Motoja",
+    "Albani Tours"
+   ],
+   "notes": "Fastest trip 2h. Average 3h 15min. Border crossing at Qafë Thanë. Struga is on Lake Ohrid, close to Ohrid town.",
+   "notesAl": "Udhëtimi më i shpejtë 2h. Mesatarisht 3h 15min. Kalimi kufitar në Qafë Thanë. Struga ndodhet në Liqenin e Ohrit, afër qytetit të Ohrit."
+  },
+  {
+   "id": "tirana_tetovo",
+   "name": "Tirana - Tetovo",
+   "nameAl": "Tiranë - Tetovë",
+   "origin": "Tiranë",
+   "destination": "Tetovë",
+   "country": "North Macedonia",
+   "countryFlag": "🇲🇰",
+   "terminalId": "east",
+   "distanceKm": 191,
+   "durationMinutes": 332,
+   "priceEur": 18,
+   "departureTimes": [
+    "07:00",
+    "08:00",
+    "09:00",
+    "13:00",
+    "17:00",
+    "19:00"
+   ],
+   "returnTimes": [
+    "05:00",
+    "09:00",
+    "22:00"
+   ],
+   "frequency": "6 daily departures, 07:00-19:00",
+   "frequencyAl": "6 nisje ditore, 07:00-19:00",
+   "operators": [
+    "Kei-Reisen",
+    "Sharr Travel",
+    "Arbeni Tours",
+    "Kabashi Tours",
+    "Albus Travel"
+   ],
+   "notes": "Average journey 5h 32min. Route via Elbasan, Struga, and Gostivar. Border crossing at Qafë Thanë. Some buses continue to Gostivar.",
+   "notesAl": "Udhëtimi mesatar 5h 32min. Itinerari nëpërmjet Elbasanit, Strugës dhe Gostivarit. Kalimi kufitar në Qafë Thanë. Disa autobusë vazhdojnë për në Gostivar."
+  },
+  {
+   "id": "tirana_gostivar",
+   "name": "Tirana - Gostivar",
+   "nameAl": "Tiranë - Gostivar",
+   "origin": "Tiranë",
+   "destination": "Gostivar",
+   "country": "North Macedonia",
+   "countryFlag": "🇲🇰",
+   "terminalId": "east",
+   "distanceKm": 163,
+   "durationMinutes": 300,
+   "priceEur": 18,
+   "departureTimes": [
+    "07:00",
+    "09:00",
+    "13:00",
+    "17:00"
+   ],
+   "returnTimes": [
+    "06:00",
+    "10:00",
+    "15:00"
+   ],
+   "frequency": "3-4 daily departures",
+   "frequencyAl": "3-4 nisje ditore",
+   "operators": [
+    "Kei-Reisen",
+    "Sharr Travel",
+    "Arbeni Tours"
+   ],
+   "notes": "Route via Elbasan, Struga. Border crossing at Qafë Thanë. Buses to Tetovo/Skopje stop in Gostivar. ~5h journey.",
+   "notesAl": "Itinerari nëpërmjet Elbasanit, Strugës. Kalimi kufitar në Qafë Thanë. Autobusat për Tetovë/Shkup ndalojnë në Gostivar. Udhëtim ~5h."
+  },
+  {
+   "id": "tirana_bitola",
+   "name": "Tirana - Bitola",
+   "nameAl": "Tiranë - Manastir",
+   "origin": "Tiranë",
+   "destination": "Bitola",
+   "country": "North Macedonia",
+   "countryFlag": "🇲🇰",
+   "terminalId": "east",
+   "distanceKm": 200,
+   "durationMinutes": 382,
+   "priceEur": 28,
+   "departureTimes": [
+    "07:45"
+   ],
+   "returnTimes": [
+    "08:00"
+   ],
+   "frequency": "1 daily departure (transfer in Ohrid)",
+   "frequencyAl": "1 nisje ditore (ndryshim në Ohrid)",
+   "operators": [
+    "Nela Travel & Tours",
+    "Amalfi Tours"
+   ],
+   "notes": "No direct bus. Transfer required in Ohrid. Total journey ~6h 22min. Alternative route via Elbasan takes ~5h 9min for ~27-29€.",
+   "notesAl": "Nuk ka autobus të drejtpërdrejtë. Kërkohet ndryshim në Ohrid. Udhëtimi total ~6h 22min. Itinerari alternativ nëpërmjet Elbasanit zgjat ~5h 9min për ~27-29€."
+  },
+  {
+   "id": "tirana_podgorica",
+   "name": "Tirana - Podgorica",
+   "nameAl": "Tiranë - Podgoricë",
+   "origin": "Tiranë",
+   "destination": "Podgorica",
+   "country": "Montenegro",
+   "countryFlag": "🇲🇪",
+   "terminalId": "east",
+   "distanceKm": 164,
+   "durationMinutes": 210,
+   "priceEur": 25,
+   "departureTimes": [
+    "06:00",
+    "08:00"
+   ],
+   "returnTimes": [
+    "10:00",
+    "15:00"
+   ],
+   "frequency": "2 daily departures, 06:00-08:00",
+   "frequencyAl": "2 nisje ditore, 06:00-08:00",
+   "operators": [
+    "Drita Travel",
+    "Jadran Ekspres",
+    "Nord Travel",
+    "FlixBus"
+   ],
+   "notes": "Route via Shkodra. Border crossing at Hani i Hotit or Muriqan. FlixBus also runs 2 rides daily from ~23€. Drita Travel departs 06:00 arriving 09:30 via Shkodra (07:50).",
+   "notesAl": "Itinerari nëpërmjet Shkodrës. Kalimi kufitar në Hani i Hotit ose Muriqan. FlixBus gjithashtu operon 2 udhëtim ditore nga ~23€. Drita Travel niset në 06:00 mbërrin në 09:30 nëpërmjet Shkodrës (07:50)."
+  },
+  {
+   "id": "tirana_ulcinj",
+   "name": "Tirana - Ulcinj",
+   "nameAl": "Tiranë - Ulqin",
+   "origin": "Tiranë",
+   "destination": "Ulcinj",
+   "country": "Montenegro",
+   "countryFlag": "🇲🇪",
+   "terminalId": "east",
+   "distanceKm": 148,
+   "durationMinutes": 210,
+   "priceEur": 23,
+   "departureTimes": [
+    "05:00",
+    "08:00",
+    "10:00",
+    "14:30"
+   ],
+   "returnTimes": [
+    "07:00",
+    "10:00",
+    "14:00"
+   ],
+   "frequency": "3-4 daily departures",
+   "frequencyAl": "3-4 nisje ditore",
+   "operators": [
+    "Drita Travel",
+    "Jadran Ekspres",
+    "Nord Travel",
+    "FlixBus"
+   ],
+   "notes": "Route via Shkodra. Border crossing at Muriqan/Sukobin. Drita Travel departs 05:00, passes Shkodra ~06:50, arrives Ulcinj ~08:30. FlixBus from ~16€.",
+   "notesAl": "Itinerari nëpërmjet Shkodrës. Kalimi kufitar në Muriqan/Sukobin. Drita Travel niset në 05:00, kalon Shkodrën ~06:50, mbërrin në Ulqin ~08:30. FlixBus nga ~16€."
+  },
+  {
+   "id": "tirana_budva",
+   "name": "Tirana - Budva",
+   "nameAl": "Tiranë - Budva",
+   "origin": "Tiranë",
+   "destination": "Budva",
+   "country": "Montenegro",
+   "countryFlag": "🇲🇪",
+   "terminalId": "east",
+   "distanceKm": 230,
+   "durationMinutes": 300,
+   "priceEur": 32,
+   "departureTimes": [
+    "05:00",
+    "06:00",
+    "08:00",
+    "10:00",
+    "12:00",
+    "14:00",
+    "14:30"
+   ],
+   "returnTimes": [
+    "06:00",
+    "08:00",
+    "10:00",
+    "14:00",
+    "16:00"
+   ],
+   "frequency": "Up to 7 daily departures, 05:00-14:30",
+   "frequencyAl": "Deri në 7 nisje ditore, 05:00-14:30",
+   "operators": [
+    "Drita Travel",
+    "Jadran Ekspres",
+    "Nord Travel",
+    "FlixBus"
+   ],
+   "notes": "Route via Shkodra, Podgorica. Earliest bus arrives Budva ~10:00. Border crossing at Hani i Hotit or Muriqan. Popular summer destination.",
+   "notesAl": "Itinerari nëpërmjet Shkodrës, Podgoricës. Autobusi më i hershëm mbërrin në Budva ~10:00. Kalimi kufitar në Hani i Hotit ose Muriqan. Destinacion popullor veror."
+  },
+  {
+   "id": "tirana_bar",
+   "name": "Tirana - Bar",
+   "nameAl": "Tiranë - Tivar",
+   "origin": "Tiranë",
+   "destination": "Bar",
+   "country": "Montenegro",
+   "countryFlag": "🇲🇪",
+   "terminalId": "east",
+   "distanceKm": 185,
+   "durationMinutes": 240,
+   "priceEur": 27,
+   "departureTimes": [
+    "05:00",
+    "08:00",
+    "14:30"
+   ],
+   "returnTimes": [
+    "07:00",
+    "12:00"
+   ],
+   "frequency": "2-3 daily departures",
+   "frequencyAl": "2-3 nisje ditore",
+   "operators": [
+    "Drita Travel",
+    "Jadran Ekspres",
+    "Nord Travel",
+    "FlixBus"
+   ],
+   "notes": "Route via Shkodra and Ulcinj. Border crossing at Muriqan/Sukobin. Port city with ferry connections to Italy (Bari).",
+   "notesAl": "Itinerari nëpërmjet Shkodrës dhe Ulqinit. Kalimi kufitar në Muriqan/Sukobin. Qytet portual me lidhje trageti për në Itali (Bari)."
+  },
+  {
+   "id": "tirana_thessaloniki",
+   "name": "Tirana - Thessaloniki",
+   "nameAl": "Tiranë - Selanik",
+   "origin": "Tiranë",
+   "destination": "Thessaloniki",
+   "country": "Greece",
+   "countryFlag": "🇬🇷",
+   "terminalId": "east",
+   "distanceKm": 400,
+   "durationMinutes": 654,
+   "priceEur": 42,
+   "departureTimes": [
+    "04:45",
+    "05:00",
+    "06:00",
+    "06:30",
+    "07:00",
+    "07:30",
+    "08:00",
+    "08:30"
+   ],
+   "returnTimes": [
+    "08:00",
+    "09:00",
+    "10:00",
+    "14:00",
+    "16:00",
+    "20:00"
+   ],
+   "frequency": "8 daily departures, 04:45-08:30",
+   "frequencyAl": "8 nisje ditore, 04:45-08:30",
+   "operators": [
+    "AMR Travel",
+    "Auloni Tours"
+   ],
+   "notes": "Average duration ~10h 54min. Border crossing at Kakavijë/Kakavia or Kapshticë. AMR Travel runs at 05:00 (arr. 16:00) and 08:30 (arr. 19:30). Arrives at Thessaloniki Central Bus Station (KTEL Macedonia).",
+   "notesAl": "Kohëzgjatja mesatare ~10h 54min. Kalimi kufitar në Kakavijë/Kakavia ose Kapshticë. AMR Travel niset në 05:00 (mbr. 16:00) dhe 08:30 (mbr. 19:30). Mbërrin në Stacionin Qendror të Autobusëve të Selanikut (KTEL Macedonia)."
+  },
+  {
+   "id": "tirana_athens",
+   "name": "Tirana - Athens",
+   "nameAl": "Tiranë - Athinë",
+   "origin": "Tiranë",
+   "destination": "Athens",
+   "country": "Greece",
+   "countryFlag": "🇬🇷",
+   "terminalId": "east",
+   "distanceKm": 730,
+   "durationMinutes": 746,
+   "priceEur": 45,
+   "departureTimes": [
+    "02:45",
+    "03:00",
+    "05:00",
+    "10:30",
+    "14:30",
+    "15:00",
+    "16:00",
+    "16:30"
+   ],
+   "returnTimes": [
+    "08:00",
+    "10:00",
+    "14:00",
+    "18:00",
+    "20:00",
+    "22:00"
+   ],
+   "frequency": "9 daily departures, 02:45-16:30",
+   "frequencyAl": "9 nisje ditore, 02:45-16:30",
+   "operators": [
+    "AMR Travel",
+    "Auloni Tours"
+   ],
+   "notes": "Fastest trip ~10h, average ~12h 26min. Late departures arrive next morning. Border crossing at Kakavijë/Kakavia. Arrives at Athens Kifisos Bus Terminal (KTEL). Overnight buses available.",
+   "notesAl": "Udhëtimi më i shpejtë ~10h, mesatarisht ~12h 26min. Nisjet e vona mbërrijnë të nesërmen në mëngjes. Kalimi kufitar në Kakavijë/Kakavia. Mbërrin në Terminalin e Autobusëve të Athinës Kifisos (KTEL). Autobusë natë të disponueshëm."
+  },
+  {
+   "id": "tirana_ioannina",
+   "name": "Tirana - Ioannina",
+   "nameAl": "Tiranë - Janinë",
+   "origin": "Tiranë",
+   "destination": "Ioannina",
+   "country": "Greece",
+   "countryFlag": "🇬🇷",
+   "terminalId": "east",
+   "distanceKm": 316,
+   "durationMinutes": 402,
+   "priceEur": 38,
+   "departureTimes": [
+    "02:45",
+    "03:00",
+    "14:45",
+    "15:00",
+    "16:00"
+   ],
+   "returnTimes": [
+    "06:00",
+    "08:00",
+    "14:00"
+   ],
+   "frequency": "5 daily departures, 02:45-16:00",
+   "frequencyAl": "5 nisje ditore, 02:45-16:00",
+   "operators": [
+    "AMR Travel",
+    "Auloni Tours"
+   ],
+   "notes": "Average duration 6h 42min. AMR Travel ~5h 30min, Diamant ~7h 45min. Border crossing at Kakavijë/Kakavia. Ioannina is a transit point to Athens. AMR Travel requires ticket collection at their office.",
+   "notesAl": "Kohëzgjatja mesatare 6h 42min. AMR Travel ~5h 30min, Diamant ~7h 45min. Kalimi kufitar në Kakavijë/Kakavia. Janina është pikë tranziti për në Athinë. AMR Travel kërkon tërheqjen e biletes në zyrën e tyre."
+  },
+  {
+   "id": "tirana_kastoria",
+   "name": "Tirana - Kastoria",
+   "nameAl": "Tiranë - Kastoria",
+   "origin": "Tiranë",
+   "destination": "Kastoria",
+   "country": "Greece",
+   "countryFlag": "🇬🇷",
+   "terminalId": "east",
+   "distanceKm": 207,
+   "durationMinutes": 177,
+   "priceEur": 25,
+   "departureTimes": [
+    "06:00"
+   ],
+   "returnTimes": [
+    "08:00"
+   ],
+   "frequency": "1 daily departure",
+   "frequencyAl": "1 nisje ditore",
+   "operators": [
+    "AMR Travel",
+    "Auloni Tours"
+   ],
+   "notes": "Journey ~2h 57min. Border crossing at Kapshticë/Krystallopigi. Limited service. Bookable via autobus.al.",
+   "notesAl": "Udhëtimi ~2h 57min. Kalimi kufitar në Kapshticë/Krystallopigi. Shërbim i kufizuar. I rezervueshëm nëpërmjet autobus.al."
+  },
+  {
+   "id": "tirana_larissa",
+   "name": "Tirana - Larissa",
+   "nameAl": "Tiranë - Larisa",
+   "origin": "Tiranë",
+   "destination": "Larissa",
+   "country": "Greece",
+   "countryFlag": "🇬🇷",
+   "terminalId": "east",
+   "distanceKm": 480,
+   "durationMinutes": 540,
+   "priceEur": 38,
+   "departureTimes": [
+    "05:00",
+    "07:00"
+   ],
+   "returnTimes": [
+    "08:00",
+    "14:00"
+   ],
+   "frequency": "1-2 daily departures",
+   "frequencyAl": "1-2 nisje ditore",
+   "operators": [
+    "AMR Travel",
+    "Auloni Tours"
+   ],
+   "notes": "Journey ~9h. Route via Ioannina or Thessaloniki. Border crossing at Kakavijë/Kakavia or Kapshticë. Bookable via autobus.al.",
+   "notesAl": "Udhëtimi ~9h. Itinerari nëpërmjet Janinës ose Selanikut. Kalimi kufitar në Kakavijë/Kakavia ose Kapshticë. I rezervueshëm nëpërmjet autobus.al."
+  },
+  {
+   "id": "tirana_volos",
+   "name": "Tirana - Volos",
+   "nameAl": "Tiranë - Volos",
+   "origin": "Tiranë",
+   "destination": "Volos",
+   "country": "Greece",
+   "countryFlag": "🇬🇷",
+   "terminalId": "east",
+   "distanceKm": 550,
+   "durationMinutes": 600,
+   "priceEur": 42,
+   "departureTimes": [
+    "05:00"
+   ],
+   "returnTimes": [
+    "08:00"
+   ],
+   "frequency": "1 daily departure",
+   "frequencyAl": "1 nisje ditore",
+   "operators": [
+    "AMR Travel",
+    "Auloni Tours"
+   ],
+   "notes": "Journey ~10h. Route via Thessaloniki or Larissa. Border crossing at Kapshticë/Krystallopigi. Bookable via autobus.al.",
+   "notesAl": "Udhëtimi ~10h. Itinerari nëpërmjet Selanikut ose Larisës. Kalimi kufitar në Kapshticë/Krystallopigi. I rezervueshëm nëpërmjet autobus.al."
+  },
+  {
+   "id": "tirana_edessa",
+   "name": "Tirana - Edessa",
+   "nameAl": "Tiranë - Edhesa",
+   "origin": "Tiranë",
+   "destination": "Edessa",
+   "country": "Greece",
+   "countryFlag": "🇬🇷",
+   "terminalId": "east",
+   "distanceKm": 350,
+   "durationMinutes": 420,
+   "priceEur": 30,
+   "departureTimes": [
+    "06:00"
+   ],
+   "returnTimes": [
+    "08:00"
+   ],
+   "frequency": "1 daily departure",
+   "frequencyAl": "1 nisje ditore",
+   "operators": [
+    "AMR Travel",
+    "Auloni Tours"
+   ],
+   "notes": "Journey ~7h. Route via Kastoria or Thessaloniki. Border crossing at Kapshticë/Krystallopigi. Bookable via autobus.al.",
+   "notesAl": "Udhëtimi ~7h. Itinerari nëpërmjet Kastorisë ose Selanikut. Kalimi kufitar në Kapshticë/Krystallopigi. I rezervueshëm nëpërmjet autobus.al."
+  },
+  {
+   "id": "tirana_istanbul",
+   "name": "Tirana - Istanbul",
+   "nameAl": "Tiranë - Stamboll",
+   "origin": "Tiranë",
+   "destination": "Istanbul",
+   "country": "Turkey",
+   "countryFlag": "🇹🇷",
+   "terminalId": "east",
+   "distanceKm": 978,
+   "durationMinutes": 1133,
+   "priceEur": 60,
+   "departureTimes": [
+    "06:30",
+    "07:00",
+    "08:00",
+    "08:30",
+    "09:00"
+   ],
+   "returnTimes": [
+    "10:00",
+    "14:00",
+    "18:00"
+   ],
+   "frequency": "5 daily departures, 06:30-09:00",
+   "frequencyAl": "5 nisje ditore, 06:30-09:00",
+   "operators": [
+    "FlixBus",
+    "Meti Comerc"
+   ],
+   "notes": "Fastest trip ~16h 15min (Alpar Turizm), average ~18h 53min. Most routes include 1 transfer via Prizren/Skopje/Sofia. Multiple border crossings (Albania-Kosovo/Macedonia, then to Turkey via Bulgaria/Greece). Overnight journey, arrive next morning ~04:00.",
+   "notesAl": "Udhëtimi më i shpejtë ~16h 15min (Alpar Turizm), mesatarisht ~18h 53min. Shumica e itinerarëve përfshijnë 1 ndryshim nëpërmjet Prizren/Shkup/Sofje. Kalime të shumta kufitare (Shqipëri-Kosovë/Maqedoni, pastaj në Turqi nëpërmjet Bullgarisë/Greqisë). Udhëtim natë, mbërrini të nesërmen në mëngjes ~04:00."
+  },
+  {
+   "id": "tirana_sofia",
+   "name": "Tirana - Sofia",
+   "nameAl": "Tiranë - Sofje",
+   "origin": "Tiranë",
+   "destination": "Sofia",
+   "country": "Bulgaria",
+   "countryFlag": "🇧🇬",
+   "terminalId": "east",
+   "distanceKm": 479,
+   "durationMinutes": 724,
+   "priceEur": 48,
+   "departureTimes": [
+    "07:00",
+    "08:00",
+    "12:00"
+   ],
+   "returnTimes": [
+    "16:00",
+    "23:30"
+   ],
+   "frequency": "3 daily departures, 07:00-12:00",
+   "frequencyAl": "3 nisje ditore, 07:00-12:00",
+   "operators": [
+    "FlixBus"
+   ],
+   "notes": "Fastest trip ~10h (Nela Travel, 12:00 dep., arr. 22:00), average ~12h 4min. Route via North Macedonia (Skopje). FlixBus from ~46€. Arrives at Sofia Central Bus Station.",
+   "notesAl": "Udhëtimi më i shpejtë ~10h (Nela Travel, nisja 12:00, mbr. 22:00), mesatarisht ~12h 4min. Itinerari nëpërmjet Maqedonisë së Veriut (Shkup). FlixBus nga ~46€. Mbërrin në Stacionin Qendror të Autobusëve të Sofjes."
+  },
+  {
+   "id": "tirana_milan",
+   "name": "Tirana - Milan",
+   "nameAl": "Tiranë - Milano",
+   "origin": "Tiranë",
+   "destination": "Milan",
+   "country": "Italy",
+   "countryFlag": "🇮🇹",
+   "terminalId": "east",
+   "distanceKm": 1050,
+   "durationMinutes": 1505,
+   "priceEur": 75,
+   "departureTimes": [
+    "10:00",
+    "18:45"
+   ],
+   "returnTimes": [
+    "10:00",
+    "18:00"
+   ],
+   "frequency": "2-4 departures per week",
+   "frequencyAl": "2-4 nisje në javë",
+   "operators": [
+    "Pistoia Viaggi",
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "Fastest trip ~25h 5min. Route via ferry (Durrës-Bari/Ancona) or overland via North Macedonia/Serbia/Hungary. FlixBus from ~61€. Arrives at Milano Autostazione Lampugnano. Long-haul journey, may include overnight portions.",
+   "notesAl": "Udhëtimi më i shpejtë ~25h 5min. Itinerari nëpërmjet tragetit (Durrës-Bari/Ankona) ose tokësor nëpërmjet Maqedonisë së Veriut/Serbisë/Hungarisë. FlixBus nga ~61€. Mbërrin në Milano Autostazione Lampugnano. Udhëtim i gjatë, mund të perfshije pjese nate."
+  },
+  {
+   "id": "tirana_rome",
+   "name": "Tirana - Rome",
+   "nameAl": "Tiranë - Romë",
+   "origin": "Tiranë",
+   "destination": "Rome",
+   "country": "Italy",
+   "countryFlag": "🇮🇹",
+   "terminalId": "east",
+   "distanceKm": 850,
+   "durationMinutes": 1910,
+   "priceEur": 90,
+   "departureTimes": [
+    "10:00",
+    "18:45"
+   ],
+   "returnTimes": [
+    "08:00",
+    "16:00"
+   ],
+   "frequency": "2-5 departures per week (FlixBus daily connections with transfers)",
+   "frequencyAl": "2-5 nisje në javë (FlixBus lidhje ditore me ndryshime)",
+   "operators": [
+    "Pistoia Viaggi",
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "No direct bus. Route via Durrës ferry or overland via multiple countries. FlixBus from ~88€. ~31h 50min journey with connections. Arrives at Roma Autostazione Tiburtina.",
+   "notesAl": "Nuk ka autobus të drejtpërdrejtë. Itinerari nëpërmjet tragetit të Durrësit ose tokësor nëpërmjet shumë vendeve. FlixBus nga ~88€. Udhëtim ~31h 50min me lidhje. Mbërrin në Roma Autostazione Tiburtina."
+  },
+  {
+   "id": "tirana_turin",
+   "name": "Tirana - Turin",
+   "nameAl": "Tiranë - Torino",
+   "origin": "Tiranë",
+   "destination": "Turin",
+   "country": "Italy",
+   "countryFlag": "🇮🇹",
+   "terminalId": "east",
+   "distanceKm": 1150,
+   "durationMinutes": 1620,
+   "priceEur": 88,
+   "departureTimes": [
+    "10:00"
+   ],
+   "returnTimes": [
+    "10:00"
+   ],
+   "frequency": "1-2 departures per week",
+   "frequencyAl": "1-2 nisje në javë",
+   "operators": [
+    "Pistoia Viaggi",
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "Long-haul route, ~27h. Operated mainly via FlixBus connections. May require changes en route.",
+   "notesAl": "Itinerar i gjatë, ~27h. Operohet kryesisht nëpërmjet lidhjeve FlixBus. Mund të kërkojë ndryshime gjatë rrugës."
+  },
+  {
+   "id": "tirana_florence",
+   "name": "Tirana - Florence",
+   "nameAl": "Tiranë - Firence",
+   "origin": "Tiranë",
+   "destination": "Florence",
+   "country": "Italy",
+   "countryFlag": "🇮🇹",
+   "terminalId": "east",
+   "distanceKm": 950,
+   "durationMinutes": 1680,
+   "priceEur": 80,
+   "departureTimes": [
+    "10:00"
+   ],
+   "returnTimes": [
+    "10:00"
+   ],
+   "frequency": "1-2 departures per week",
+   "frequencyAl": "1-2 nisje në javë",
+   "operators": [
+    "Pistoia Viaggi",
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "Long-haul route, ~28h. FlixBus with connections. Firenze Lines operates weekly direct service. Arrives at Firenze Autostazione.",
+   "notesAl": "Itinerar i gjatë, ~28h. FlixBus me lidhje. Firenze Lines operon shërbim të drejtpërdrejtë javor. Mbërrin në Firenze Autostazione."
+  },
+  {
+   "id": "tirana_verona",
+   "name": "Tirana - Verona",
+   "nameAl": "Tiranë - Veronë",
+   "origin": "Tiranë",
+   "destination": "Verona",
+   "country": "Italy",
+   "countryFlag": "🇮🇹",
+   "terminalId": "east",
+   "distanceKm": 1000,
+   "durationMinutes": 1440,
+   "priceEur": 75,
+   "departureTimes": [
+    "10:00"
+   ],
+   "returnTimes": [
+    "10:00"
+   ],
+   "frequency": "1-2 departures per week",
+   "frequencyAl": "1-2 nisje në javë",
+   "operators": [
+    "Pistoia Viaggi",
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "Long-haul route, ~24h. Route via ferry or overland. Bookable via autobus.al. Arrives at Verona Porta Nuova bus station.",
+   "notesAl": "Itinerar i gjatë, ~24h. Itinerari nëpërmjet tragetit ose tokësor. I rezervueshëm nëpërmjet autobus.al. Mbërrin në stacionin e autobusëve Verona Porta Nuova."
+  },
+  {
+   "id": "tirana_genoa",
+   "name": "Tirana - Genoa",
+   "nameAl": "Tiranë - Gjenova",
+   "origin": "Tiranë",
+   "destination": "Genoa",
+   "country": "Italy",
+   "countryFlag": "🇮🇹",
+   "terminalId": "east",
+   "distanceKm": 1100,
+   "durationMinutes": 1560,
+   "priceEur": 80,
+   "departureTimes": [
+    "10:00"
+   ],
+   "returnTimes": [
+    "10:00"
+   ],
+   "frequency": "1-2 departures per week",
+   "frequencyAl": "1-2 nisje në javë",
+   "operators": [
+    "Pistoia Viaggi",
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "Long-haul route, ~26h. Route via ferry or overland via Milan. Bookable via autobus.al. Arrives at Genova Piazza della Vittoria.",
+   "notesAl": "Itinerar i gjatë, ~26h. Itinerari nëpërmjet tragetit ose tokësor nëpërmjet Milanos. I rezervueshëm nëpërmjet autobus.al. Mbërrin në Genova Piazza della Vittoria."
+  },
+  {
+   "id": "tirana_munich",
+   "name": "Tirana - Munich",
+   "nameAl": "Tiranë - Mynih",
+   "origin": "Tiranë",
+   "destination": "Munich",
+   "country": "Germany",
+   "countryFlag": "🇩🇪",
+   "terminalId": "east",
+   "distanceKm": 1344,
+   "durationMinutes": 1360,
+   "priceEur": 85,
+   "departureTimes": [
+    "14:50"
+   ],
+   "returnTimes": [
+    "14:50"
+   ],
+   "frequency": "Up to 2 daily departures",
+   "frequencyAl": "Deri në 2 nisje ditore",
+   "operators": [
+    "Erli Travel",
+    "Meti Comerc",
+    "FlixBus",
+    "Pati Travel",
+    "Kei-Reisen"
+   ],
+   "notes": "Fastest trip ~22h 40min. FlixBus from ~81€. Overnight journey. Route via Balkans overland. Arrives at Munich ZOB (central bus station).",
+   "notesAl": "Udhëtimi më i shpejtë ~22h 40min. FlixBus nga ~81€. Udhëtim nate. Itinerari tokësor nëpërmjet Ballkanit. Mbërrin në Munich ZOB (stacioni qendror i autobusëve)."
+  },
+  {
+   "id": "tirana_stuttgart",
+   "name": "Tirana - Stuttgart",
+   "nameAl": "Tiranë - Shtutgart",
+   "origin": "Tiranë",
+   "destination": "Stuttgart",
+   "country": "Germany",
+   "countryFlag": "🇩🇪",
+   "terminalId": "east",
+   "distanceKm": 1566,
+   "durationMinutes": 1555,
+   "priceEur": 105,
+   "departureTimes": [
+    "11:35"
+   ],
+   "returnTimes": [
+    "11:00"
+   ],
+   "frequency": "1-2 departures per week",
+   "frequencyAl": "1-2 nisje në javë",
+   "operators": [
+    "Erli Travel",
+    "Meti Comerc",
+    "FlixBus",
+    "Pati Travel",
+    "Kei-Reisen"
+   ],
+   "notes": "Journey ~25h 55min. Long-haul overland route. Arrives at Stuttgart Airport/Fair bus station.",
+   "notesAl": "Udhëtimi ~25h 55min. Itinerar tokësor i gjatë. Mbërrin në stacionin e autobusëve Stuttgart Airport/Fair."
+  },
+  {
+   "id": "tirana_frankfurt",
+   "name": "Tirana - Frankfurt",
+   "nameAl": "Tiranë - Frankfurt",
+   "origin": "Tiranë",
+   "destination": "Frankfurt",
+   "country": "Germany",
+   "countryFlag": "🇩🇪",
+   "terminalId": "east",
+   "distanceKm": 1650,
+   "durationMinutes": 1620,
+   "priceEur": 115,
+   "departureTimes": [
+    "10:00"
+   ],
+   "returnTimes": [
+    "10:00"
+   ],
+   "frequency": "1-2 departures per week",
+   "frequencyAl": "1-2 nisje në javë",
+   "operators": [
+    "Erli Travel",
+    "Meti Comerc",
+    "FlixBus",
+    "Pati Travel",
+    "Kei-Reisen"
+   ],
+   "notes": "Long-haul route, ~27h. FlixBus with connections via Munich or Vienna. Limited direct services.",
+   "notesAl": "Itinerar i gjatë, ~27h. FlixBus me lidhje nëpërmjet Munich ose Vienna. Shërbime të kufizuara të drejtpërdrejta."
+  },
+  {
+   "id": "tirana_dusseldorf",
+   "name": "Tirana - Düsseldorf",
+   "nameAl": "Tiranë - Dyseldorf",
+   "origin": "Tiranë",
+   "destination": "Düsseldorf",
+   "country": "Germany",
+   "countryFlag": "🇩🇪",
+   "terminalId": "east",
+   "distanceKm": 1800,
+   "durationMinutes": 1800,
+   "priceEur": 120,
+   "departureTimes": [
+    "10:00"
+   ],
+   "returnTimes": [
+    "10:00"
+   ],
+   "frequency": "1-2 departures per week",
+   "frequencyAl": "1-2 nisje në javë",
+   "operators": [
+    "Erli Travel",
+    "Meti Comerc",
+    "FlixBus",
+    "Pati Travel",
+    "Kei-Reisen"
+   ],
+   "notes": "Long-haul route, ~30h. Overland via Balkans and Central Europe. Bookable via autobus.al. Arrives at Düsseldorf ZOB.",
+   "notesAl": "Itinerar i gjatë, ~30h. Tokësor nëpërmjet Ballkanit dhe Europës Qendrore. I rezervueshëm nëpërmjet autobus.al. Mbërrin në Düsseldorf ZOB."
+  },
+  {
+   "id": "tirana_berlin",
+   "name": "Tirana - Berlin",
+   "nameAl": "Tiranë - Berlin",
+   "origin": "Tiranë",
+   "destination": "Berlin",
+   "country": "Germany",
+   "countryFlag": "🇩🇪",
+   "terminalId": "east",
+   "distanceKm": 1700,
+   "durationMinutes": 1740,
+   "priceEur": 115,
+   "departureTimes": [
+    "10:00"
+   ],
+   "returnTimes": [
+    "10:00"
+   ],
+   "frequency": "1-2 departures per week",
+   "frequencyAl": "1-2 nisje në javë",
+   "operators": [
+    "Erli Travel",
+    "Meti Comerc",
+    "FlixBus",
+    "Pati Travel",
+    "Kei-Reisen"
+   ],
+   "notes": "Long-haul route, ~29h. Overland via Balkans and Central Europe. Bookable via autobus.al. Arrives at Berlin ZOB (Zentraler Omnibusbahnhof).",
+   "notesAl": "Itinerar i gjatë, ~29h. Tokësor nëpërmjet Ballkanit dhe Europës Qendrore. I rezervueshëm nëpërmjet autobus.al. Mbërrin në Berlin ZOB (Zentraler Omnibusbahnhof)."
+  },
+  {
+   "id": "tirana_hamburg",
+   "name": "Tirana - Hamburg",
+   "nameAl": "Tiranë - Hamburg",
+   "origin": "Tiranë",
+   "destination": "Hamburg",
+   "country": "Germany",
+   "countryFlag": "🇩🇪",
+   "terminalId": "east",
+   "distanceKm": 1900,
+   "durationMinutes": 1920,
+   "priceEur": 125,
+   "departureTimes": [
+    "10:00"
+   ],
+   "returnTimes": [
+    "10:00"
+   ],
+   "frequency": "1-2 departures per week",
+   "frequencyAl": "1-2 nisje në javë",
+   "operators": [
+    "Erli Travel",
+    "Meti Comerc",
+    "FlixBus",
+    "Pati Travel",
+    "Kei-Reisen"
+   ],
+   "notes": "Long-haul route, ~32h. Overland via Balkans and Central Europe. Bookable via autobus.al. Arrives at Hamburg ZOB.",
+   "notesAl": "Itinerar i gjatë, ~32h. Tokësor nëpërmjet Ballkanit dhe Europës Qendrore. I rezervueshëm nëpërmjet autobus.al. Mbërrin në Hamburg ZOB."
+  },
+  {
+   "id": "tirana_vienna",
+   "name": "Tirana - Vienna",
+   "nameAl": "Tiranë - Vjenë",
+   "origin": "Tiranë",
+   "destination": "Vienna",
+   "country": "Austria",
+   "countryFlag": "🇦🇹",
+   "terminalId": "east",
+   "distanceKm": 1100,
+   "durationMinutes": 1200,
+   "priceEur": 80,
+   "departureTimes": [
+    "14:50"
+   ],
+   "returnTimes": [
+    "14:00"
+   ],
+   "frequency": "1-2 daily departures (FlixBus)",
+   "frequencyAl": "1-2 nisje ditore (FlixBus)",
+   "operators": [
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "FlixBus network connection. ~20h journey. Route via Balkans overland. Arrives at Vienna Erdberg bus station.",
+   "notesAl": "Lidhje e rrjetit FlixBus. Udhëtim ~20h. Itinerari tokësor nëpërmjet Ballkanit. Mbërrin në stacionin e autobusëve Vienna Erdberg."
+  },
+  {
+   "id": "tirana_budapest",
+   "name": "Tirana - Budapest",
+   "nameAl": "Tiranë - Budapest",
+   "origin": "Tiranë",
+   "destination": "Budapest",
+   "country": "Hungary",
+   "countryFlag": "🇭🇺",
+   "terminalId": "east",
+   "distanceKm": 900,
+   "durationMinutes": 960,
+   "priceEur": 70,
+   "departureTimes": [
+    "14:50"
+   ],
+   "returnTimes": [
+    "12:00"
+   ],
+   "frequency": "1-2 daily departures (FlixBus)",
+   "frequencyAl": "1-2 nisje ditore (FlixBus)",
+   "operators": [
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "FlixBus network connection. ~16h journey. Route via Serbia. Arrives at Budapest Népliget bus station.",
+   "notesAl": "Lidhje e rrjetit FlixBus. Udhëtim ~16h. Itinerari nëpërmjet Serbisë. Mbërrin në stacionin e autobusëve Budapest Népliget."
+  },
+  {
+   "id": "tirana_belgrade",
+   "name": "Tirana - Belgrade",
+   "nameAl": "Tiranë - Beograd",
+   "origin": "Tiranë",
+   "destination": "Belgrade",
+   "country": "Serbia",
+   "countryFlag": "🇷🇸",
+   "terminalId": "east",
+   "distanceKm": 700,
+   "durationMinutes": 780,
+   "priceEur": 48,
+   "departureTimes": [
+    "08:00"
+   ],
+   "returnTimes": [
+    "14:00"
+   ],
+   "frequency": "1-2 daily departures (FlixBus)",
+   "frequencyAl": "1-2 nisje ditore (FlixBus)",
+   "operators": [
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "FlixBus network connection. ~13h journey. Route via Skopje and Niš. Arrives at Belgrade BAS bus station.",
+   "notesAl": "Lidhje e rrjetit FlixBus. Udhëtim ~13h. Itinerari nëpërmjet Shkupit dhe Nishit. Mbërrin në stacionin e autobusëve BAS të Beogradit."
+  },
+  {
+   "id": "tirana_dubrovnik",
+   "name": "Tirana - Dubrovnik",
+   "nameAl": "Tiranë - Dubrovnik",
+   "origin": "Tiranë",
+   "destination": "Dubrovnik",
+   "country": "Croatia",
+   "countryFlag": "🇭🇷",
+   "terminalId": "east",
+   "distanceKm": 340,
+   "durationMinutes": 420,
+   "priceEur": 35,
+   "departureTimes": [
+    "06:00"
+   ],
+   "returnTimes": [
+    "08:00"
+   ],
+   "frequency": "1 daily departure (FlixBus)",
+   "frequencyAl": "1 nisje ditore (FlixBus)",
+   "operators": [
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "FlixBus network connection. ~7h journey via Montenegro coast. Seasonal service, more frequent in summer.",
+   "notesAl": "Lidhje e rrjetit FlixBus. Udhëtim ~7h nëpërmjet bregdetit të Malit të Zi. Shërbim sezonal, më i shpeshtë në verë."
+  },
+  {
+   "id": "tirana_zagreb",
+   "name": "Tirana - Zagreb",
+   "nameAl": "Tiranë - Zagreb",
+   "origin": "Tiranë",
+   "destination": "Zagreb",
+   "country": "Croatia",
+   "countryFlag": "🇭🇷",
+   "terminalId": "east",
+   "distanceKm": 850,
+   "durationMinutes": 900,
+   "priceEur": 60,
+   "departureTimes": [
+    "14:50"
+   ],
+   "returnTimes": [
+    "10:00"
+   ],
+   "frequency": "1 daily departure (FlixBus)",
+   "frequencyAl": "1 nisje ditore (FlixBus)",
+   "operators": [
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "FlixBus network connection. ~15h journey via Serbia or Bosnia. Arrives at Zagreb bus station.",
+   "notesAl": "Lidhje e rrjetit FlixBus. Udhëtim ~15h nëpërmjet Serbisë ose Bosnjës. Mbërrin në stacionin e autobusëve të Zagrebit."
+  },
+  {
+   "id": "tirana_ljubljana",
+   "name": "Tirana - Ljubljana",
+   "nameAl": "Tiranë - Lubjanë",
+   "origin": "Tiranë",
+   "destination": "Ljubljana",
+   "country": "Slovenia",
+   "countryFlag": "🇸🇮",
+   "terminalId": "east",
+   "distanceKm": 950,
+   "durationMinutes": 1020,
+   "priceEur": 65,
+   "departureTimes": [
+    "14:50"
+   ],
+   "returnTimes": [
+    "08:00"
+   ],
+   "frequency": "1 daily departure (FlixBus)",
+   "frequencyAl": "1 nisje ditore (FlixBus)",
+   "operators": [
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "FlixBus network connection. ~17h journey. Route via Balkans overland. Arrives at Ljubljana bus station.",
+   "notesAl": "Lidhje e rrjetit FlixBus. Udhëtim ~17h. Itinerari tokësor nëpërmjet Ballkanit. Mbërrin në stacionin e autobusëve të Ljubljanës."
+  },
+  {
+   "id": "tirana_paris",
+   "name": "Tirana - Paris",
+   "nameAl": "Tiranë - Paris",
+   "origin": "Tiranë",
+   "destination": "Paris",
+   "country": "France",
+   "countryFlag": "🇫🇷",
+   "terminalId": "east",
+   "distanceKm": 1900,
+   "durationMinutes": 2200,
+   "priceEur": 150,
+   "departureTimes": [
+    "10:00"
+   ],
+   "returnTimes": [
+    "08:00"
+   ],
+   "frequency": "1-2 departures per week (FlixBus)",
+   "frequencyAl": "1-2 nisje në javë (FlixBus)",
+   "operators": [
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "Ultra long-haul FlixBus connection. ~36h 40min with transfers. Route via Italy or Balkans/Central Europe. Arrives at Paris Bercy Seine.",
+   "notesAl": "Lidhje ultra e gjatë e rrjetit FlixBus. ~36h 40min me ndryshime. Itinerari nëpërmjet Italisë ose Ballkanit/Europës Qendrore. Mbërrin në Paris Bercy Seine."
+  },
+  {
+   "id": "tirana_amsterdam",
+   "name": "Tirana - Amsterdam",
+   "nameAl": "Tiranë - Amsterdam",
+   "origin": "Tiranë",
+   "destination": "Amsterdam",
+   "country": "Netherlands",
+   "countryFlag": "🇳🇱",
+   "terminalId": "east",
+   "distanceKm": 2050,
+   "durationMinutes": 2400,
+   "priceEur": 150,
+   "departureTimes": [
+    "10:00"
+   ],
+   "returnTimes": [
+    "08:00"
+   ],
+   "frequency": "1-2 departures per week (FlixBus)",
+   "frequencyAl": "1-2 nisje në javë (FlixBus)",
+   "operators": [
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "Ultra long-haul FlixBus connection, ~40h with transfers. Route via Central Europe.",
+   "notesAl": "Lidhje ultra e gjatë e rrjetit FlixBus, ~40h me ndryshime. Itinerari nëpërmjet Europës Qendrore."
+  },
+  {
+   "id": "tirana_split",
+   "name": "Tirana - Split",
+   "nameAl": "Tiranë - Split",
+   "origin": "Tiranë",
+   "destination": "Split",
+   "country": "Croatia",
+   "countryFlag": "🇭🇷",
+   "terminalId": "east",
+   "distanceKm": 500,
+   "durationMinutes": 540,
+   "priceEur": 38,
+   "departureTimes": [
+    "06:00"
+   ],
+   "returnTimes": [
+    "08:00"
+   ],
+   "frequency": "1 daily departure (seasonal)",
+   "frequencyAl": "1 nisje ditore (sezonale)",
+   "operators": [
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "FlixBus network connection. ~9h journey via Montenegro coast. More frequent in summer. Arrives at Split bus station.",
+   "notesAl": "Lidhje e rrjetit FlixBus. Udhëtim ~9h nëpërmjet bregdetit të Malit të Zi. Me e shpeshte në verë. Mbërrin në stacionin e autobusëve të Splitit."
+  },
+  {
+   "id": "tirana_barcelona",
+   "name": "Tirana - Barcelona",
+   "nameAl": "Tiranë - Barcelonë",
+   "origin": "Tiranë",
+   "destination": "Barcelona",
+   "country": "Spain",
+   "countryFlag": "🇪🇸",
+   "terminalId": "east",
+   "distanceKm": 2100,
+   "durationMinutes": 2520,
+   "priceEur": 155,
+   "departureTimes": [
+    "10:00"
+   ],
+   "returnTimes": [
+    "08:00"
+   ],
+   "frequency": "1-2 departures per week (FlixBus)",
+   "frequencyAl": "1-2 nisje në javë (FlixBus)",
+   "operators": [
+    "FlixBus"
+   ],
+   "notes": "Ultra long-haul FlixBus connection, ~42h with transfers. Route via Italy or Southern France. Arrives at Barcelona Nord bus station.",
+   "notesAl": "Lidhje ultra e gjatë e rrjetit FlixBus, ~42h me ndryshime. Itinerari nëpërmjet Italisë ose Francës Jugore. Mbërrin në stacionin Barcelona Nord."
+  },
+  {
+   "id": "tirana_zurich",
+   "name": "Tirana - Zurich",
+   "nameAl": "Tiranë - Zyrih",
+   "origin": "Tiranë",
+   "destination": "Zurich",
+   "country": "Switzerland",
+   "countryFlag": "🇨🇭",
+   "terminalId": "east",
+   "distanceKm": 1500,
+   "durationMinutes": 1500,
+   "priceEur": 100,
+   "departureTimes": [
+    "10:00"
+   ],
+   "returnTimes": [
+    "08:00"
+   ],
+   "frequency": "1-2 departures per week",
+   "frequencyAl": "1-2 nisje në javë",
+   "operators": [
+    "FlixBus",
+    "Pati Travel"
+   ],
+   "notes": "Long-haul route, ~25h. Route via Balkans and Central Europe. Bookable via autobus.al. Arrives at Zürich Carparkplatz bus station.",
+   "notesAl": "Itinerar i gjatë, ~25h. Itinerari nëpërmjet Ballkanit dhe Europës Qendrore. I rezervueshëm nëpërmjet autobus.al. Mbërrin në stacionin Zürich Carparkplatz."
+  }
+ ],
+ "terminals": [
+  {
+   "id": "east",
+   "name": "East Terminal (Terminali Lindor)",
+   "nameAl": "Terminali Lindor i Autobusave",
+   "address": "Lundër 1, pranë TEG, Tiranë",
+   "latitude": 41.3275,
+   "longitude": 19.8491,
+   "description": "Main terminal for international and southeastern routes. Located at TEG (Tirana East Gate) shopping center, ~7.5 km from city center. Handles routes to Kosovo, North Macedonia, Greece, Turkey, Bulgaria, Montenegro, Italy, and Germany. Also known as \"Terminali Lindor\" or \"East Gate Lindor\".",
+   "descriptionAl": "Terminali kryesor për linjat ndërkombëtare dhe ato jugore-lindore. Ndodhet në TEG (Tirana East Gate), ~7.5 km nga qendra e qytetit. Mbulon linjat për në Kosovë, Maqedoninë e Veriut, Greqi, Turqi, Bullgari, Mal të Zi, Itali dhe Gjermani. I njohur edhe si \"Terminali Lindor\" ose \"East Gate Lindor\"."
+  },
+  {
+   "id": "south_north",
+   "name": "South & North Terminal",
+   "nameAl": "Terminali i Jugut dhe Veriut",
+   "address": "Rruga Kastriotët, pranë Casa Italia, Tiranë",
+   "latitude": 41.3436,
+   "longitude": 19.7894,
+   "description": "Secondary terminal used by some Montenegro-bound buses (via Shkodra). Also known as \"Kthesa e Kamzës\". Some Drita Travel services to Montenegro depart from here.",
+   "descriptionAl": "Terminal dytësor i përdorur nga disa autobusë për në Mal të Zi (nëpërmjet Shkodrës). I njohur edhe si \"Kthesa e Kamzës\". Disa shërbime të Drita Travel për në Mal të Zi nisen nga këtu."
+  },
+  {
+   "id": "dritan_hoxha",
+   "name": "Str. Dritan Hoxha Station",
+   "nameAl": "Stacioni Rruga Dritan Hoxha",
+   "address": "Rruga Dritan Hoxha, Tiranë",
+   "latitude": 41.335,
+   "longitude": 19.82,
+   "description": "Departure point for some Kosovo operators (Tirana Metropol, etc.). Located centrally, more convenient than East Terminal for some travelers.",
+   "descriptionAl": "Pikë nisje për disa operatorë të Kosovës (Tirana Metropol, etj.). Ndodhet në qendër, më e përshtatshme se Terminali Lindor për disa udhëtarë."
+  },
+  {
+   "id": "amr_office",
+   "name": "AMR Travel Office",
+   "nameAl": "Zyra AMR Travel",
+   "address": "Pranë Terminalit Lindor, Tiranë",
+   "latitude": 41.328,
+   "longitude": 19.8495,
+   "description": "AMR Travel office at East Terminal. Passengers on AMR Travel buses to Greece must collect tickets from this office before departure.",
+   "descriptionAl": "Zyra e AMR Travel në Terminalin Lindor. Pasagjerët e autobusëve AMR Travel për në Greqi duhet të tërheqin biletat nga kjo zyrë para nisjes."
+  },
+  {
+   "id": "zogu_i_zi",
+   "name": "Zogu i Zi International Bus Station",
+   "nameAl": "Stacioni Ndërkombëtar i Autobusëve Zogu i Zi",
+   "address": "Rruga Ali Kolonja, pas Pallatit të Sportit Asllan Rusi, Tiranë",
+   "latitude": 41.334,
+   "longitude": 19.812,
+   "description": "Original international bus station located behind the Asllan Rusi Sports Palace, near Zogu i Zi Square. Some international operators still depart from here, though most routes have moved to the East Terminal (TEG).",
+   "descriptionAl": "Stacioni i vjetër ndërkombëtar i autobusëve i vendosur pas Pallatit të Sportit Asllan Rusi, pranë Sheshit Zogu i Zi. Disa operatorë ndërkombëtarë ende nisen nga këtu, megjithëse shumica e linjave janë zhvendosur në Terminalin Lindor (TEG)."
+  }
+ ]
+}

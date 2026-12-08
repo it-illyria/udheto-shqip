@@ -1,0 +1,116 @@
+[
+ {
+  "id": "skanderbeg",
+  "nameAl": "Sheshi Skanderbeg",
+  "nameEn": "Skanderbeg Square",
+  "category": "history",
+  "busLines": [
+   "1",
+   "1A",
+   "2",
+   "3",
+   "4",
+   "5",
+   "5A",
+   "8A"
+  ],
+  "stopAl": "Sheshi Skanderbeg",
+  "desc": {
+   "sq": "Zemra e Tiranës — sheshi kryesor me shtatoren e Skënderbeut, Xhaminë e Ethem Beut dhe Kullën e Sahatit.",
+   "en": "The heart of Tirana - the main square featuring the Skanderbeg statue, the Ethem Bey Mosque and the Clock Tower."
+  }
+ },
+ {
+  "id": "muzeu_historik",
+  "nameAl": "Muzeu Historik Kombëtar",
+  "nameEn": "National History Museum",
+  "category": "history",
+  "busLines": [
+   "1",
+   "2",
+   "3",
+   "5A"
+  ],
+  "stopAl": "Sheshi Skanderbeg",
+  "desc": {
+   "sq": "Muzeu më i madh i Shqipërisë me koleksione nga prehistoria deri në ditët e sotme, i njohur për mozaikun e tij gjigant.",
+   "en": "Albania's largest museum with collections spanning prehistory to the present day, famous for its giant mosaic facade."
+  }
+ },
+ {
+  "id": "bunkart2",
+  "nameAl": "Bunk'Art 2",
+  "nameEn": "Bunk'Art 2",
+  "category": "culture",
+  "busLines": [
+   "3",
+   "8A",
+   "5"
+  ],
+  "stopAl": "Ministria e Brendshme",
+  "desc": {
+   "sq": "Bunker i Luftës së Ftohtë i shndërruar në muze arti — tregon historinë e fshehtë të sigurimit shqiptar.",
+   "en": "A Cold War nuclear bunker turned art museum, telling the hidden history of the Albanian secret police."
+  }
+ },
+ {
+  "id": "pazari_ri",
+  "nameAl": "Pazari i Ri",
+  "nameEn": "New Bazaar",
+  "category": "market",
+  "busLines": [
+   "1A",
+   "2",
+   "4"
+  ],
+  "stopAl": "Pazari i Ri",
+  "desc": {
+   "sq": "Tregu historik i Tiranës i rindërtuar — plot me dyqane artizanale, kafene dhe produkte lokale të freskëta.",
+   "en": "Tirana's restored historic market - full of artisan shops, cafes and fresh local produce in an Ottoman-era setting."
+  }
+ },
+ {
+  "id": "parku_madh",
+  "nameAl": "Parku i Madh",
+  "nameEn": "Grand Park",
+  "category": "nature",
+  "busLines": [
+   "2",
+   "5A",
+   "11"
+  ],
+  "stopAl": "Parku Rinia / Rruga e Kavajës",
+  "desc": {
+   "sq": "Parku urban kryesor i Tiranës me liqen artificial, shtigje për shëtitje dhe mundësi rekreative për të gjithë.",
+   "en": "Tirana's main urban park featuring an artificial lake, walking paths and recreational facilities for all ages."
+  }
+ },
+ {
+  "id": "liqeni",
+  "nameAl": "Liqeni Artificial",
+  "nameEn": "Artificial Lake Park",
+  "category": "nature",
+  "busLines": [
+   "5A"
+  ],
+  "stopAl": "Liqeni Artificial",
+  "desc": {
+   "sq": "Park i dashur nga tiranasit me liqen, restorante buzë ujit dhe pamje të qeta — ideal për relaksim jashtë qytetit.",
+   "en": "A beloved Tirana park with a serene lake, waterside restaurants and peaceful views - perfect for relaxing outside the city centre."
+  }
+ },
+ {
+  "id": "zoo",
+  "nameAl": "Parku Zoologjik",
+  "nameEn": "Tirana Zoo",
+  "category": "nature",
+  "busLines": [
+   "5"
+  ],
+  "stopAl": "Parku Zoologjik",
+  "desc": {
+   "sq": "Kopshti zoologjik i Tiranës me një larmi kafshësh — destinacion i preferuar për familjet me fëmijë.",
+   "en": "Tirana's zoological park with a variety of animals - a favourite destination for families with children."
+  }
+ }
+]
