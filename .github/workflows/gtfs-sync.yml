@@ -1,0 +1,58 @@
+name: gtfs-sync
+
+# Weekly check of the official Tirana GTFS feed. When the feed changed, the pages are
+# regenerated and a pull request is opened for review. Nothing is deployed automatically.
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # lastmod in sitemap.xml comes from git history
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Download the GTFS feed
+        run: node scripts/sync-data.mjs --gtfs-only
+
+      - name: Regenerate pages
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: node scripts/build.mjs
+
+      - name: Validate
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: node scripts/seo-validate.mjs
+
+      - name: Open a pull request if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "GTFS feed unchanged - nothing to do."
+            exit 0
+          fi
+          VERSION=$(node --input-type=module -e "import { readCsv } from './scripts/lib.mjs'; console.log(readCsv('data/gtfs/feed_info.txt')[0].feed_version)")
+          END=$(node --input-type=module -e "import { readCsv } from './scripts/lib.mjs'; console.log(readCsv('data/gtfs/feed_info.txt')[0].feed_end_date)")
+          BRANCH="gtfs-sync/${VERSION}-$(date +%Y%m%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add -A
+          git commit -m "Update GTFS data to feed ${VERSION}"
+          git push -u origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" \
+            --title "Update GTFS data (feed ${VERSION})" \
+            --body "The Municipality of Tirana published a new GTFS feed (version ${VERSION}, valid until ${END}). Pages, sitemap and search index were regenerated and passed \`seo:validate\`. Review the diff, then merge to deploy."

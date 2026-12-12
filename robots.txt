@@ -1,6 +1,21 @@
+# Public pages are open to all crawlers, including search and answer engines.
 User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /api/
+
+# Named search/answer crawlers are listed explicitly. A named group replaces the * group,
+# so the private-route rules are repeated here.
+User-agent: OAI-SearchBot
+User-agent: Googlebot
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# GPTBot (AI training) is independent of ChatGPT Search (OAI-SearchBot) and follows the * rules above.
+# To opt out of training without affecting search visibility, add:
+#   User-agent: GPTBot
+#   Disallow: /
 
 Sitemap: https://udheto-shqip.vercel.app/sitemap.xml

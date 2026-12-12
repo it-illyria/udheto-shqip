@@ -6,6 +6,18 @@ on:
   pull_request:
 
 jobs:
+  seo-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: SEO validation (titles, canonicals, hreflang, JSON-LD, sitemap, links)
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: node scripts/seo-validate.mjs
+
   html-and-links:
     runs-on: ubuntu-latest
     steps:

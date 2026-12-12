@@ -9,15 +9,15 @@
     intl: { sq: "Ndërkombëtare", en: "International" },
     term: { sq: "Terminal", en: "Terminal" }
   };
+  function lang() { return document.documentElement.lang === "en" ? "en" : "sq"; }
   var index = null;
   function load(cb) {
     if (index) return cb(index);
-    fetch("/assets/search-index.json").then(function (r) { return r.json(); }).then(function (d) {
+    fetch("/assets/search-index." + lang() + ".json").then(function (r) { return r.json(); }).then(function (d) {
       index = d.map(function (i) { return { t: i[0], n: i[1], s: i[2], u: i[3], c: i[4], tc: i[5], f: fold(i[1] + " " + i[2]) }; });
       cb(index);
     }).catch(function () { index = []; cb(index); });
   }
-  function lang() { return document.documentElement.getAttribute("data-lang") === "en" ? "en" : "sq"; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
   function init(box) {

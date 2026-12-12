@@ -1,20 +1,34 @@
 # Udhëto Shqip
 
-> Aplikacion falas për transportin publik në Shqipëri: linjat urbane të Tiranës (orare zyrtare GTFS të Bashkisë Tiranë, CC BY-SA 4.0), autobusë ndërqytetës dhe ndërkombëtarë, stacione, terminale dhe aeroporti Rinas. Projekt i pavarur, jo zyrtar i Bashkisë. / Free app for public transport in Albania: Tirana urban bus lines, intercity and international routes, stops, terminals and Rinas airport.
+> Aplikacion falas për transportin publik në Shqipëri: linjat urbane të Tiranës (orare zyrtare GTFS të Bashkisë Tiranë, CC BY-SA 4.0), autobusë ndërqytetës dhe ndërkombëtarë, stacione, terminale dhe aeroporti Rinas. Projekt i pavarur, jo zyrtar i Bashkisë. / Free app for public transport in Albania: Tirana urban bus lines, intercity and international routes, stops, terminals and Rinas airport. Independent project, not an official Municipality service.
 
 ## Fakte kryesore / Key facts
-- 27 linja urbane, 297 stacione, 69 linja ndërqytetëse, 47 linja ndërkombëtare.
-- Pozicionet e autobusëve janë të përllogaritura nga oraret (GTFS-Realtime ende i papublikuar nga Bashkia).
-- Oraret ndërqytetëse/ndërkombëtare janë të përafërta; verifikohen në terminal.
+- 27 linja urbane, 297 stacione, 69 linja ndërqytetëse, 47 linja ndërkombëtare. / 27 urban lines, 297 stops, 69 intercity routes, 47 international routes.
+- Oraret urbane: feed GTFS i Bashkisë Tiranë, versioni 2026-11-12, i vlefshëm deri më 31.12.2026. / Urban timetables: Municipality of Tirana GTFS feed, version 2026-11-12, valid until 31.12.2026.
+- Pozicionet e autobusëve janë të përllogaritura nga oraret (GTFS-Realtime ende i papublikuar nga Bashkia). / Bus positions are estimated from timetables (GTFS-Realtime not yet published by the Municipality).
+- Oraret ndërqytetëse/ndërkombëtare janë të përafërta; verifikohen në terminal. / Intercity and international times are approximate; verify at the terminal.
 - Android: https://play.google.com/store/apps/details?id=com.lika_inc.udheto_shqip · iOS: https://apps.apple.com/us/app/udh%C3%ABto-shqip/id6802132313
 
-## Faqet kryesore / Main pages
-- [Linjat urbane](https://udheto-shqip.vercel.app/linjat): të gjitha linjat e Tiranës me itinerar dhe orar
-- [Stacionet](https://udheto-shqip.vercel.app/stacionet): stacionet urbane dhe linjat që i shërbejnë
-- [Ndërqytetëse](https://udheto-shqip.vercel.app/ndercytetese): linjat ndërqytetëse me çmime dhe operatorë
-- [Ndërkombëtare](https://udheto-shqip.vercel.app/nderkombetare): linjat drejt 17 vendeve
+## Shqip
+- [Urbanët në Tiranë](https://udheto-shqip.vercel.app/urbanet-tirane): përmbledhje e rrjetit urban
+- [Linjat urbane](https://udheto-shqip.vercel.app/urbanet-tirane/linjat): të gjitha linjat e Tiranës me itinerar dhe orar
+- [Stacionet](https://udheto-shqip.vercel.app/urbanet-tirane/stacionet): stacionet urbane dhe linjat që i shërbejnë
+- [Ndërqytetëse](https://udheto-shqip.vercel.app/transport-nderqytetes): linjat ndërqytetëse me çmime dhe operatorë
+- [Ndërkombëtare](https://udheto-shqip.vercel.app/transport-nderkombetar): linjat drejt 17 vendeve
 - [Terminalet](https://udheto-shqip.vercel.app/terminalet): adresat dhe linjat për çdo terminal
-- [Aeroporti Rinas](https://udheto-shqip.vercel.app/aeroporti): autobus GT 8260 dhe GT 8262
-- [Qytete të tjera](https://udheto-shqip.vercel.app/qytetet): Vlorë, Korçë, Shkodër, Divjakë, Elbasan, Sarandë (integrohen së shpejti)
+- [Aeroporti Rinas](https://udheto-shqip.vercel.app/transport-aeroporti): autobus GT 8260 dhe GT 8262
+- [Qytete të tjera](https://udheto-shqip.vercel.app/qytetet): Vlorë, Korçë, Shkodër, Divjakë, Elbasan, Sarandë
 - [Pyetje të shpeshta](https://udheto-shqip.vercel.app/faq)
-- [Të dhënat & burimet](https://udheto-shqip.vercel.app/te-dhenat): burimet, licenca dhe saktësia
+- [Të dhënat & burimet](https://udheto-shqip.vercel.app/burimet-e-te-dhenat): burimet, licenca dhe saktësia
+
+## English
+- [Tirana city buses](https://udheto-shqip.vercel.app/en/tirana-public-transport): overview of the urban network
+- [Tirana bus routes](https://udheto-shqip.vercel.app/en/tirana-bus-routes): every Tirana line with route and timetable
+- [Tirana bus stops](https://udheto-shqip.vercel.app/en/tirana-bus-stops): urban stops and the lines serving them
+- [Intercity buses](https://udheto-shqip.vercel.app/en/albania-intercity-buses): intercity routes with prices and operators
+- [International buses](https://udheto-shqip.vercel.app/en/albania-international-buses): routes to 17 countries
+- [Bus terminals](https://udheto-shqip.vercel.app/en/bus-terminals-tirana): addresses and routes for each terminal
+- [Airport transport](https://udheto-shqip.vercel.app/en/tirana-airport-transport): buses GT 8260 and GT 8262
+- [Other cities](https://udheto-shqip.vercel.app/en/albanian-cities-bus-lines): Vlorë, Korçë, Shkodër, Divjakë, Elbasan, Sarandë
+- [FAQ](https://udheto-shqip.vercel.app/en/faq)
+- [Data & sources](https://udheto-shqip.vercel.app/en/data-sources): sources, license and accuracy
