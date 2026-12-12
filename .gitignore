@@ -5,3 +5,7 @@ node_modules/
 __pycache__/
 data/gtfs/
 data/*.mts
+
+# Editor / assistant local files — never commit
+.claude/
+.idea/
