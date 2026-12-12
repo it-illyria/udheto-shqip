@@ -1,6 +1,58 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/linjat",
+      "destination": "/urbanet-tirane/linjat",
+      "permanent": true
+    },
+    {
+      "source": "/linjat/:slug",
+      "destination": "/urbanet-tirane/linjat/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/stacionet",
+      "destination": "/urbanet-tirane/stacionet",
+      "permanent": true
+    },
+    {
+      "source": "/stacionet/:slug",
+      "destination": "/urbanet-tirane/stacionet/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/ndercytetese",
+      "destination": "/transport-nderqytetes",
+      "permanent": true
+    },
+    {
+      "source": "/ndercytetese/:slug",
+      "destination": "/transport-nderqytetes/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/nderkombetare",
+      "destination": "/transport-nderkombetar",
+      "permanent": true
+    },
+    {
+      "source": "/nderkombetare/:slug",
+      "destination": "/transport-nderkombetar/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/aeroporti",
+      "destination": "/transport-aeroporti",
+      "permanent": true
+    },
+    {
+      "source": "/te-dhenat",
+      "destination": "/burimet-e-te-dhenat",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/get",

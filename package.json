@@ -5,7 +5,11 @@
   "description": "Marketing site for Udhëto Shqip — static HTML/CSS/JS, no build step.",
   "scripts": {
     "dev": "npx --yes serve . -l 3000",
-    "start": "npm run dev"
+    "start": "npm run dev",
+    "build": "node scripts/build.mjs",
+    "sync:gtfs": "node scripts/sync-data.mjs --gtfs-only",
+    "sync:all": "node scripts/sync-data.mjs",
+    "seo:validate": "node scripts/seo-validate.mjs"
   },
   "dependencies": {
     "@upstash/redis": "^1.38.4"

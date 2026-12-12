@@ -3,6 +3,7 @@
 //   2. app constants (intercity, international, tourist spots, airport lines) -> data/*.json
 //
 // Usage:  node scripts/sync-data.mjs            (APP_DIR defaults to ../transit/tirana-transit)
+//         node scripts/sync-data.mjs --gtfs-only  (only the GTFS feed; used by the weekly CI job)
 //         APP_DIR=/path/to/app node scripts/sync-data.mjs
 // Then:   node scripts/build.mjs
 import fs from 'node:fs';
@@ -30,6 +31,10 @@ try {
 }
 fs.rmSync(zipPath);
 console.log('GTFS extracted ->', path.join(DATA, 'gtfs'));
+if (process.argv.includes('--gtfs-only')) {
+  console.log('--gtfs-only: skipping the app constants.');
+  process.exit(0);
+}
 
 // ---- 2. App constants ------------------------------------------------------
 async function loadTs(file, { stubColors = false } = {}) {

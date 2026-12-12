@@ -1,0 +1,44 @@
+[
+  [
+    "Aplikacioni funksionon offline?",
+    "Does the app work offline?",
+    "Po. Oraret, stacionet dhe linjat ruhen në pajisje pas hapjes së parë me internet.",
+    "Yes. Timetables, stops and lines are cached on your device after the first launch with internet."
+  ],
+  [
+    "Pse pozicionet e autobusëve nuk janë gjithmonë të sakta?",
+    "Why aren't bus positions always accurate?",
+    "Bashkia e Tiranës nuk ka publikuar ende një feed GTFS-Realtime zyrtar; aplikacioni përdor një përllogaritje të bazuar në orare deri sa feed-i zyrtar të jetë gati.",
+    "The Municipality of Tirana has not yet published an official GTFS-Realtime feed; the app runs a schedule-based estimate until the official feed is available."
+  ],
+  [
+    "Nga vijnë oraret e autobusëve urbanë?",
+    "Where do urban bus timetables come from?",
+    "Nga feed-i publik GTFS i Bashkisë Tiranë (licencë CC BY-SA 4.0). Shih faqen <a href=\"{{data}}\">Të dhënat & burimet</a>.",
+    "From the Municipality of Tirana's public GTFS feed (CC BY-SA 4.0 license). See <a href=\"{{data}}\">Data & sources</a>."
+  ],
+  [
+    "Si e fshij llogarinë time?",
+    "How do I delete my account?",
+    "Udhëto Shqip nuk kërkon llogari. Për të fshirë të dhënat lokale, çinstaloni aplikacionin ose përdorni “Clear data” te cilësimet e Android.",
+    "Udhëto Shqip does not require an account. To remove local data, uninstall the app or use “Clear data” in Android settings."
+  ],
+  [
+    "Si e blej biletën e autobusit?",
+    "How do I buy a bus ticket?",
+    "Udhëto Shqip nuk shet bileta. Për linjat ndërqytetëse pagesa bëhet zakonisht te shoferi ose te sportelët e terminalit; për ato ndërkombëtare rezervoni te sportelët e terminalit.",
+    "Udhëto Shqip does not sell tickets. For intercity routes you usually pay the driver or terminal counters; for international routes book at the terminal counters."
+  ],
+  [
+    "Si mund të korrigjoj një linjë ose stacion?",
+    "How can I correct a line or stop?",
+    "Na dërgoni detajet te <a href=\"{{support}}\">Mbështetja</a> dhe do t'i verifikojmë me burimin zyrtar.",
+    "Send us the details via <a href=\"{{support}}\">Support</a> and we will verify against the official source."
+  ],
+  [
+    "A është Udhëto Shqip aplikacion zyrtar i Bashkisë?",
+    "Is Udhëto Shqip an official Municipality app?",
+    "Jo. Është projekt i pavarur që përdor të dhënat e hapura të Bashkisë Tiranë.",
+    "No. It is an independent project that uses the Municipality of Tirana's open data."
+  ]
+]
