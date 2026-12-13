@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/admin",
+      "destination": "/admin/ads",
+      "permanent": false
+    },
+    {
       "source": "/linjat",
       "destination": "/urbanet-tirane/linjat",
       "permanent": true
