@@ -7,14 +7,14 @@ Static site generated from the official Tirana GTFS feed and the app's route dat
 ```bash
 npm run sync:all      # GTFS feed + app data (needs the app repo next to this one; APP_DIR to override)
 npm run sync:gtfs     # GTFS feed only (what the weekly CI job runs)
-npm run build         # regenerate every page, sitemap.xml, robots.txt, llms.txt and the search indexes
+npm run build:site    # regenerate every page, sitemap.xml, robots.txt, llms.txt and the search indexes
 npm run seo:validate  # check titles, canonicals, hreflang, JSON-LD, sitemap, internal links, thin pages
 ```
 
 - `scripts/build.mjs` generates each page once per language (`LANG`); templates use `T(sq, en)` / `tx(sq, en)`. Do not edit the generated `*.html` by hand.
 - `content/privacy.frag.html` and `content/support.frag.html` hold the (bilingual) privacy and support text; `content/faq.json` holds the FAQ.
 - `data/*.json` is app data (intercity, international, airport, tourist, other cities); `data/gtfs/` is the downloaded feed and is not committed.
-- The canonical domain comes from `SITE_URL` (default `https://udheto-shqip.vercel.app`). To switch to the real domain set the `SITE_URL` repository **variable** (Settings → Variables) and rebuild with `SITE_URL=https://udheto-shqip.com npm run build`, then change the default in `scripts/build.mjs` and `scripts/seo-validate.mjs`.
+- The canonical domain comes from `SITE_URL` (default `https://udheto-shqip.vercel.app`). To switch to the real domain set the `SITE_URL` repository **variable** (Settings → Variables) and rebuild with `SITE_URL=https://udheto-shqip.com npm run build:site`, then change the default in `scripts/build.mjs` and `scripts/seo-validate.mjs`.
 
 ## URL structure
 
