@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Reklamat — Udhëto Shqip (admin)</title>
+<link rel="icon" href="/assets/icon.png">
+<link rel="stylesheet" href="/admin/ads.css">
+</head>
+<body>
+
+<header class="bar">
+  <strong>Reklamat · Udhëto Shqip</strong>
+  <span id="who" class="muted"></span>
+  <button type="button" id="logout" class="ghost" hidden>Dil</button>
+</header>
+
+<main>
+  <!-- Login -->
+  <section id="login" class="card narrow" hidden>
+    <h1>Hyrje admin</h1>
+    <form id="login-form" autocomplete="on">
+      <label>Email <input type="email" id="email" required autocomplete="username"></label>
+      <label>Fjalëkalimi <input type="password" id="password" required autocomplete="current-password"></label>
+      <div id="anon-wrap">
+        <label>Çelësi publik (anon) i Supabase
+          <input type="text" id="anon" autocomplete="off" spellcheck="false">
+        </label>
+        <p class="hint">Vendoset një herë dhe ruhet vetëm në këtë shfletues. Gjendet te Supabase → Project Settings → API (çelësi <em>anon</em>/<em>publishable</em>, jo <em>service_role</em>).</p>
+      </div>
+      <button type="submit" class="primary">Hyr</button>
+      <p id="login-msg" class="msg" role="alert"></p>
+    </form>
+  </section>
+
+  <!-- List -->
+  <section id="list-view" hidden>
+    <div class="row">
+      <h1>Reklamat</h1>
+      <button type="button" id="new-ad" class="primary">+ Reklamë e re</button>
+    </div>
+    <p id="list-msg" class="msg" role="alert"></p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Biznesi</th><th>Titulli</th><th>Vendi</th><th>Targetimi</th>
+            <th>Periudha</th><th>Statusi</th><th>Shfaqje</th><th>Klikime</th><th>Udhëzime</th><th></th>
+          </tr>
+        </thead>
+        <tbody id="ads-body"></tbody>
+      </table>
+    </div>
+
+    <h2>Raport për klientin</h2>
+    <div class="row-inline">
+      <select id="report-advertiser"></select>
+      <button type="button" id="report-csv">Shkarko CSV</button>
+    </div>
+  </section>
+
+  <!-- Editor -->
+  <section id="edit-view" class="card" hidden>
+    <h1 id="edit-title">Reklamë e re</h1>
+    <form id="ad-form" novalidate>
+      <div class="grid">
+        <label>Biznesi (i brendshëm) <input id="f-advertiser" required maxlength="80"></label>
+        <label>Statusi
+          <select id="f-status">
+            <option value="draft">draft (nuk shfaqet)</option>
+            <option value="active">active (shfaqet)</option>
+            <option value="paused">paused (e ndalur)</option>
+          </select>
+        </label>
+
+        <label>Titulli (maks. 60) <input id="f-title" required maxlength="60"></label>
+        <label>Teksti i butonit (maks. 24) <input id="f-cta" maxlength="24" placeholder="Telefono, Shiko, Rezervo"></label>
+
+        <label class="wide">Përshkrimi (maks. 120) <input id="f-body" maxlength="120"></label>
+
+        <label class="wide">Lidhja — <code>https://…</code> ose <code>tel:+355…</code>
+          <input id="f-link" required placeholder="tel:+355691234567" spellcheck="false">
+        </label>
+
+        <label>Adresa e biznesit (maks. 80) <input id="f-address" maxlength="80"></label>
+        <label>Koordinatat e biznesit (për "Udhëzime")
+          <input id="f-place" placeholder="41.3275, 19.8187" spellcheck="false">
+          <span class="hint">Google Maps → klik i djathtë mbi vendin → kopjo koordinatat. Bosh = pa buton udhëzimesh.</span>
+        </label>
+
+        <label>Fillon më <input type="date" id="f-start" required></label>
+        <label>Mbaron më (përfshirë) <input type="date" id="f-end" required></label>
+
+        <label>Vendi
+          <select id="f-placement">
+            <option value="home">Faqja kryesore (vetëm globale)</option>
+            <option value="stop">Ekrani i stacionit</option>
+          </select>
+        </label>
+        <label>Pesha (1–100) <input type="number" id="f-weight" min="1" max="100" value="1"></label>
+
+        <fieldset class="wide" id="target-set">
+          <legend>Targetimi (vetëm për "stacion")</legend>
+          <label class="inline"><input type="radio" name="target" value="global" checked> Të gjitha stacionet</label>
+          <label class="inline"><input type="radio" name="target" value="stops"> Stacione të caktuara</label>
+          <label class="inline"><input type="radio" name="target" value="zone"> Zonë (rreth një pike)</label>
+          <div id="t-stops" hidden>
+            <label>ID-të e stacioneve, të ndara me presje <input id="f-stops" placeholder="S101, S102" spellcheck="false"></label>
+          </div>
+          <div id="t-zone" hidden>
+            <div class="grid">
+              <label>Qendra (lat, lon) <input id="f-zone" placeholder="41.3275, 19.8187" spellcheck="false"></label>
+              <label>Rrezja në metra (50–20000) <input type="number" id="f-radius" min="50" max="20000" value="400"></label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="wide">
+          <legend>Gjuhët (asnjë e zgjedhur = të gjitha)</legend>
+          <label class="inline"><input type="checkbox" name="lang" value="sq"> sq</label>
+          <label class="inline"><input type="checkbox" name="lang" value="en"> en</label>
+          <label class="inline"><input type="checkbox" name="lang" value="it"> it</label>
+          <label class="inline"><input type="checkbox" name="lang" value="de"> de</label>
+          <label class="inline"><input type="checkbox" name="lang" value="fr"> fr</label>
+          <label class="inline"><input type="checkbox" name="lang" value="es"> es</label>
+        </fieldset>
+
+        <label class="wide">Imazhi (JPEG, PNG ose WebP, deri 512 KB, mundësisht katror)
+          <input type="file" id="f-image" accept="image/jpeg,image/png,image/webp">
+          <span id="image-state" class="hint"></span>
+        </label>
+      </div>
+
+      <h2>Parapamje</h2>
+      <div id="preview" class="preview" aria-live="polite"></div>
+
+      <p id="edit-msg" class="msg" role="alert"></p>
+      <div class="row-inline">
+        <button type="submit" class="primary" id="save">Ruaj</button>
+        <button type="button" id="cancel" class="ghost">Anulo</button>
+      </div>
+    </form>
+  </section>
+</main>
+
+<script src="/admin/ads.js"></script>
+</body>
+</html>

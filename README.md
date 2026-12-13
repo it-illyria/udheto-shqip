@@ -101,3 +101,12 @@ Set **Base directory** to `.`, **Publish directory** to `.`, build command empty
 - [ ] No analytics wired up — add a privacy-respecting option (Plausible, Umami) if you want visit numbers
 - [ ] Landing page has no actual in-app screenshots yet — swap the feature graphic section for a screenshot strip once `docs/SCREENSHOTS.md` captures exist
 - [ ] No CI yet beyond the HTML/link check in `.github/workflows/check.yml` — consider adding a Lighthouse budget check once the real domain is live
+
+## Ads admin (`/admin/ads`)
+
+Manages the in-app ads (create/edit/pause/delete, image upload, CSV report) stored in Supabase. Not linked from the site, `noindex`, `Disallow` in robots.txt.
+
+- Login is Supabase Auth (email + password). The page only holds the public anon key (pasted once, kept in that browser's localStorage). **Never put the `service_role` key here.** Permissions are decided by RLS (`public.is_ads_admin()`, migration `20261213000000_ads_admin.sql` in the app repo).
+- One-time setup (app repo `docs/ADS.md`): `db push`, create the user in Supabase Authentication, switch OFF "Allow new users to sign up", then add the user to `public.ad_admins`.
+- `vercel.json` gives `/admin/ads*` its own strict CSP (connects only to the project's Supabase host, no inline script/style); the generic rule excludes that path. Netlify `_headers` has no such override, so the page only works on Vercel.
+- `npm run dev` (`serve`) serves the page but does not apply the Vercel headers/CSP.
