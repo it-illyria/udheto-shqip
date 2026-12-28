@@ -4,7 +4,7 @@
 
 ## Fakte kryesore / Key facts
 - 27 linja urbane, 297 stacione, 69 linja ndërqytetëse, 47 linja ndërkombëtare. / 27 urban lines, 297 stops, 69 intercity routes, 47 international routes.
-- Oraret urbane: feed GTFS i Bashkisë Tiranë, versioni 2026-11-12, i vlefshëm deri më 31.12.2026. / Urban timetables: Municipality of Tirana GTFS feed, version 2026-11-12, valid until 31.12.2026.
+- Oraret urbane: feed GTFS i Bashkisë Tiranë, versioni 2026-12-21, i vlefshëm deri më 31.12.2027. / Urban timetables: Municipality of Tirana GTFS feed, version 2026-12-21, valid until 31.12.2027.
 - Pozicionet e autobusëve janë të përllogaritura nga oraret (GTFS-Realtime ende i papublikuar nga Bashkia). / Bus positions are estimated from timetables (GTFS-Realtime not yet published by the Municipality).
 - Oraret ndërqytetëse/ndërkombëtare janë të përafërta; verifikohen në terminal. / Intercity and international times are approximate; verify at the terminal.
 - Android: https://play.google.com/store/apps/details?id=com.lika_inc.udheto_shqip · iOS: https://apps.apple.com/us/app/udh%C3%ABto-shqip/id6802132313
